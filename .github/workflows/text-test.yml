@@ -1,0 +1,25 @@
+name: text-test
+on:
+  workflow_dispatch:
+    inputs:
+      models: {description: 'models', default: 'shimmer blink potion e5small'}
+  push:
+    branches: [main]
+    paths: ['lab/**', 'data/**', '.github/workflows/text-test.yml']
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q "model2vec[sparse]" sentence-transformers huggingface_hub numpy scipy
+      - run: python lab/text_test.py data results ${{ github.event.inputs.models || 'shimmer blink potion e5small' }} 2>&1 | tee /tmp/text_log.txt; mkdir -p results; cp /tmp/text_log.txt results/ || true
+        shell: bash
+      - name: Save results to branch results
+        run: |
+          mkdir -p results; git config user.name lab-bot; git config user.email lab-bot@users.noreply.github.com
+          cp -r results /tmp/r; git checkout -B results; rm -rf results; cp -r /tmp/r results
+          git add results; git commit -m "text test ${GITHUB_SHA::7}" || exit 0; git push -f origin results

@@ -1,0 +1,1652 @@
+{
+"live_wave": {
+"kind": "live",
+"anchors": [
+"คลื่นสูงเท่าไหร่",
+"ตอนนี้คลื่นแรงไหม",
+"ทะเลมีคลื่นลมแรงหรือเปล่า",
+"how high are the waves",
+"what is the wave height now",
+"is the sea rough today"
+],
+"tests": {
+"th": [
+"วันนี้คลื่นกี่เมตร",
+"ออกทะเลพรุ่งนี้คลื่นจะใหญ่มั้ย",
+"ทะเลนิ่งไหมช่วงนี้",
+"คลื่นลูกใหญ่อยู่หรือเปล่าแถวนี้"
+],
+"en": [
+"wave forecast for tomorrow",
+"how big is the swell right now",
+"are the seas calm enough"
+],
+"ja": [
+"今日の波の高さは？"
+],
+"zh": [
+"现在浪有多高？"
+],
+"vi": [
+"Sóng hôm nay cao bao nhiêu?"
+],
+"id": [
+"Berapa tinggi ombak hari ini?"
+],
+"ko": [
+"지금 파도 높이가 얼마나 돼요?"
+],
+"es": [
+"¿Qué altura tienen las olas hoy?"
+],
+"my": [
+"ဒီနေ့ လှိုင်း ဘယ်လောက်မြင့်လဲ"
+],
+"km": [
+"រលកថ្ងៃនេះខ្ពស់ប៉ុន្មាន?"
+],
+"ms": [
+"Berapa tinggi ombak sekarang?"
+],
+"fil": [
+"Gaano kataas ang alon ngayon?"
+],
+"pt": [
+"Qual a altura das ondas hoje?"
+],
+"de": [
+"Wie hoch sind die Wellen heute?"
+],
+"fr": [
+"Quelle est la hauteur des vagues ?"
+],
+"it": [
+"Quanto sono alte le onde oggi?"
+],
+"nl": [
+"Hoe hoog zijn de golven vandaag?"
+],
+"pl": [
+"Jak wysokie są dziś fale?"
+],
+"tr": [
+"Bugün dalgalar ne kadar yüksek?"
+]
+}
+},
+"live_tide": {
+"kind": "live",
+"anchors": [
+"น้ำขึ้นกี่โมง",
+"น้ำลงสุดเวลาไหน",
+"ตารางน้ำขึ้นน้ำลงวันนี้",
+"what time is high tide",
+"when is low tide",
+"tide table for today"
+],
+"tests": {
+"th": [
+"น้ำจะขึ้นเต็มที่ตอนไหน",
+"พรุ่งนี้น้ำลงกี่โมง",
+"ระดับน้ำทะเลตอนนี้เท่าไหร่",
+"น้ำเกิดน้ำตายดูยังไง"
+],
+"en": [
+"next high water time",
+"when does the tide go out",
+"tide times this afternoon"
+],
+"ja": [
+"満潮は何時ですか？"
+],
+"zh": [
+"今天几点涨潮？"
+],
+"vi": [
+"Mấy giờ thủy triều lên?"
+],
+"id": [
+"Jam berapa air pasang?"
+],
+"ko": [
+"만조 시간이 언제예요?"
+],
+"es": [
+"¿A qué hora es la marea alta?"
+],
+"my": [
+"ဒီရေတက်ချိန် ဘယ်အချိန်လဲ"
+],
+"km": [
+"ទឹកជំនោរឡើងម៉ោងប៉ុន្មាន?"
+],
+"ms": [
+"Pukul berapa air pasang?"
+],
+"fil": [
+"Anong oras ang high tide?"
+],
+"pt": [
+"Que horas é a maré alta?"
+],
+"de": [
+"Wann ist Hochwasser?"
+],
+"fr": [
+"À quelle heure est la marée haute ?"
+],
+"it": [
+"A che ora c'è l'alta marea?"
+],
+"nl": [
+"Hoe laat is het hoogwater?"
+],
+"pl": [
+"O której jest przypływ?"
+],
+"tr": [
+"Gelgit ne zaman yükselecek?"
+]
+}
+},
+"live_wind": {
+"kind": "live",
+"anchors": [
+"ลมแรงเท่าไหร่",
+"ลมพัดมาทางไหน",
+"ความเร็วลมตอนนี้",
+"how strong is the wind",
+"wind direction now",
+"wind speed today"
+],
+"tests": {
+"th": [
+"ลมกี่น็อต",
+"วันนี้ลมตะวันออกหรือลมตะวันตก",
+"ลมจะแรงขึ้นตอนบ่ายไหม",
+"ลมมรสุมเข้ายัง"
+],
+"en": [
+"how many knots is the wind",
+"which way is the wind blowing",
+"will it get windy later"
+],
+"ja": [
+"風速はどのくらい？"
+],
+"zh": [
+"现在风有多大？"
+],
+"vi": [
+"Gió mạnh bao nhiêu?"
+],
+"id": [
+"Seberapa kencang anginnya?"
+],
+"ko": [
+"바람이 얼마나 세요?"
+],
+"es": [
+"¿Qué tan fuerte sopla el viento?"
+],
+"my": [
+"လေ ဘယ်လောက်ပြင်းလဲ"
+],
+"km": [
+"ខ្យល់បក់ខ្លាំងប៉ុណ្ណា?"
+],
+"ms": [
+"Berapa kuat angin sekarang?"
+],
+"fil": [
+"Gaano kalakas ang hangin?"
+],
+"pt": [
+"Qual a velocidade do vento?"
+],
+"de": [
+"Wie stark ist der Wind?"
+],
+"fr": [
+"Quelle est la force du vent ?"
+],
+"it": [
+"Quanto è forte il vento?"
+],
+"nl": [
+"Hoe hard waait het?"
+],
+"pl": [
+"Jak silny jest wiatr?"
+],
+"tr": [
+"Rüzgar ne kadar kuvvetli?"
+]
+}
+},
+"live_storm": {
+"kind": "live",
+"anchors": [
+"จะมีพายุไหม",
+"ฝนจะตกหรือเปล่า",
+"ออกเรือวันนี้ปลอดภัยไหม",
+"is there a storm coming",
+"will it rain today",
+"is it safe to go out by boat"
+],
+"tests": {
+"th": [
+"มีประกาศเตือนพายุหรือเปล่า",
+"เมฆฝนฟ้าคะนองจะมาตอนไหน",
+"อากาศแย่ไหมพรุ่งนี้",
+"ควรงดออกเรือมั้ย"
+],
+"en": [
+"any thunderstorm warning",
+"weather forecast for my trip",
+"should I stay in port today"
+],
+"ja": [
+"台風は来ますか？"
+],
+"zh": [
+"今天会下雨吗？"
+],
+"vi": [
+"Hôm nay có bão không?"
+],
+"id": [
+"Apakah akan ada badai?"
+],
+"ko": [
+"오늘 비 와요?"
+],
+"es": [
+"¿Viene una tormenta?"
+],
+"my": [
+"မုန်တိုင်း လာမလား"
+],
+"km": [
+"តើនឹងមានព្យុះទេ?"
+],
+"ms": [
+"Adakah ribut akan datang?"
+],
+"fil": [
+"May bagyo bang darating?"
+],
+"pt": [
+"Vai ter tempestade hoje?"
+],
+"de": [
+"Kommt ein Sturm?"
+],
+"fr": [
+"Y a-t-il un orage prévu ?"
+],
+"it": [
+"Arriva un temporale?"
+],
+"nl": [
+"Komt er storm aan?"
+],
+"pl": [
+"Czy nadchodzi burza?"
+],
+"tr": [
+"Fırtına geliyor mu?"
+]
+}
+},
+"live_moon": {
+"kind": "live",
+"anchors": [
+"วันนี้ขึ้นกี่ค่ำ",
+"ข้างขึ้นหรือข้างแรม",
+"คืนนี้พระจันทร์เต็มดวงไหม",
+"what is the moon phase",
+"is it full moon tonight",
+"lunar day today"
+],
+"tests": {
+"th": [
+"วันนี้แรมกี่ค่ำ",
+"จันทร์ดับวันไหน",
+"คืนไหนเดือนมืด",
+"ดวงจันทร์ขึ้นกี่โมง"
+],
+"en": [
+"when is the next new moon",
+"moon phase this week",
+"what time does the moon rise"
+],
+"ja": [
+"今日の月齢は？"
+],
+"zh": [
+"今天是农历几号？"
+],
+"vi": [
+"Hôm nay trăng tròn chưa?"
+],
+"id": [
+"Fase bulan hari ini apa?"
+],
+"ko": [
+"오늘 달 모양이 어때요?"
+],
+"es": [
+"¿En qué fase está la luna?"
+],
+"my": [
+"ဒီနေ့ လ ဘယ်အဆင့်လဲ"
+],
+"km": [
+"ថ្ងៃនេះព្រះចន្ទពេញបូណ៌មីទេ?"
+],
+"ms": [
+"Bulan fasa apa hari ini?"
+],
+"fil": [
+"Kabilugan ba ng buwan ngayong gabi?"
+],
+"pt": [
+"Qual é a fase da lua?"
+],
+"de": [
+"Welche Mondphase haben wir?"
+],
+"fr": [
+"Quelle est la phase de la lune ?"
+],
+"it": [
+"In che fase è la luna?"
+],
+"nl": [
+"Welke maanfase is het?"
+],
+"pl": [
+"Jaka jest faza księżyca?"
+],
+"tr": [
+"Ay hangi evrede?"
+]
+}
+},
+"live_current": {
+"kind": "live",
+"anchors": [
+"กระแสน้ำแรงไหม",
+"วันนี้น้ำเป็นยังไง น้ำเกิดหรือน้ำตาย",
+"กำลังน้ำวันนี้",
+"how strong is the current",
+"current speed today",
+"is it a spring tide or neap tide"
+],
+"tests": {
+"th": [
+"น้ำไหลแรงหรือเปล่า",
+"น้ำนิ่งตอนกี่โมง",
+"วันนี้น้ำวิ่งไหม",
+"กระแสน้ำไปทางไหน"
+],
+"en": [
+"which way is the current running",
+"when is slack water",
+"is the water moving fast today"
+],
+"ja": [
+"潮の流れは速いですか？"
+],
+"zh": [
+"今天水流急吗？"
+],
+"vi": [
+"Dòng chảy hôm nay mạnh không?"
+],
+"id": [
+"Arus laut hari ini kuat?"
+],
+"ko": [
+"오늘 조류가 센가요?"
+],
+"es": [
+"¿Qué tan fuerte es la corriente?"
+],
+"my": [
+"ရေစီးကြောင်း ပြင်းလား"
+],
+"km": [
+"ចរន្តទឹកខ្លាំងទេថ្ងៃនេះ?"
+],
+"ms": [
+"Arus laut kuat tak hari ini?"
+],
+"fil": [
+"Malakas ba ang agos ngayon?"
+],
+"pt": [
+"A corrente está forte hoje?"
+],
+"de": [
+"Wie stark ist die Strömung?"
+],
+"fr": [
+"Le courant est-il fort aujourd'hui ?"
+],
+"it": [
+"La corrente è forte oggi?"
+],
+"nl": [
+"Hoe sterk is de stroming?"
+],
+"pl": [
+"Czy prąd jest dziś silny?"
+],
+"tr": [
+"Akıntı bugün güçlü mü?"
+]
+}
+},
+"live_score": {
+"kind": "live",
+"anchors": [
+"วันนี้ตกปลาดีไหม",
+"คะแนนจุดนี้เท่าไหร่",
+"วันนี้ไปตกหมึกได้ไหม",
+"is today good for fishing",
+"what is the fishing score here",
+"should I go fishing today"
+],
+"tests": {
+"th": [
+"วันไหนในสัปดาห์นี้ปลากินดีสุด",
+"จุดนี้น่าไปไหม",
+"ไปตกหมึกคืนนี้คุ้มไหม",
+"ทำไมคะแนนวันนี้ต่ำ"
+],
+"en": [
+"best day this week to fish",
+"rate this spot for me",
+"why is the score low"
+],
+"ja": [
+"今日は釣れそうですか？"
+],
+"zh": [
+"今天适合钓鱼吗？"
+],
+"vi": [
+"Hôm nay câu cá có tốt không?"
+],
+"id": [
+"Hari ini bagus buat mancing?"
+],
+"ko": [
+"오늘 낚시하기 좋은 날이에요?"
+],
+"es": [
+"¿Es buen día para pescar?"
+],
+"my": [
+"ဒီနေ့ ငါးမျှားဖို့ ကောင်းလား"
+],
+"km": [
+"ថ្ងៃនេះល្អសម្រាប់ស្ទូចត្រីទេ?"
+],
+"ms": [
+"Hari ini sesuai untuk memancing?"
+],
+"fil": [
+"Maganda bang mangisda ngayon?"
+],
+"pt": [
+"Hoje é um bom dia para pescar?"
+],
+"de": [
+"Ist heute ein guter Angeltag?"
+],
+"fr": [
+"Est-ce un bon jour pour pêcher ?"
+],
+"it": [
+"Oggi è una buona giornata per pescare?"
+],
+"nl": [
+"Is het vandaag goed visweer?"
+],
+"pl": [
+"Czy dziś jest dobry dzień na ryby?"
+],
+"tr": [
+"Bugün balık tutmak için iyi mi?"
+]
+}
+},
+"live_sun": {
+"kind": "live",
+"anchors": [
+"พระอาทิตย์ขึ้นกี่โมง",
+"พระอาทิตย์ตกกี่โมง",
+"ฟ้ามืดกี่โมง",
+"what time is sunrise",
+"when is sunset",
+"what time does it get dark"
+],
+"tests": {
+"th": [
+"ตะวันตกดินเวลาเท่าไหร่",
+"เช้ามืดฟ้าสางกี่โมง",
+"แดดออกกี่โมงพรุ่งนี้",
+"ค่ำกี่โมงวันนี้"
+],
+"en": [
+"sun up time tomorrow",
+"what time is dusk",
+"first light time"
+],
+"ja": [
+"日の出は何時？"
+],
+"zh": [
+"几点日落？"
+],
+"vi": [
+"Mấy giờ mặt trời mọc?"
+],
+"id": [
+"Jam berapa matahari terbenam?"
+],
+"ko": [
+"일출 시간이 언제예요?"
+],
+"es": [
+"¿A qué hora sale el sol?"
+],
+"my": [
+"နေထွက်ချိန် ဘယ်အချိန်လဲ"
+],
+"km": [
+"ព្រះអាទិត្យលិចម៉ោងប៉ុន្មាន?"
+],
+"ms": [
+"Pukul berapa matahari terbit?"
+],
+"fil": [
+"Anong oras lulubog ang araw?"
+],
+"pt": [
+"Que horas o sol se põe?"
+],
+"de": [
+"Wann geht die Sonne auf?"
+],
+"fr": [
+"À quelle heure se couche le soleil ?"
+],
+"it": [
+"A che ora sorge il sole?"
+],
+"nl": [
+"Hoe laat gaat de zon onder?"
+],
+"pl": [
+"O której wschodzi słońce?"
+],
+"tr": [
+"Güneş saat kaçta batıyor?"
+]
+}
+},
+"live_seatemp": {
+"kind": "live",
+"anchors": [
+"อุณหภูมิน้ำทะเลเท่าไหร่",
+"น้ำทะเลร้อนหรือเย็น",
+"อุณหภูมิผิวน้ำวันนี้",
+"what is the sea temperature",
+"water temperature today",
+"how warm is the sea"
+],
+"tests": {
+"th": [
+"น้ำกี่องศา",
+"ทะเลอุ่นไหมตอนนี้",
+"น้ำเย็นลงหรือยัง",
+"องศาน้ำทะเลแถวนี้"
+],
+"en": [
+"how cold is the water",
+"sea surface temp here",
+"water temp in degrees"
+],
+"ja": [
+"海水温は何度ですか？"
+],
+"zh": [
+"海水温度是多少？"
+],
+"vi": [
+"Nhiệt độ nước biển bao nhiêu?"
+],
+"id": [
+"Suhu air laut berapa?"
+],
+"ko": [
+"바닷물 온도가 몇 도예요?"
+],
+"es": [
+"¿Cuál es la temperatura del agua?"
+],
+"my": [
+"ပင်လယ်ရေ အပူချိန် ဘယ်လောက်လဲ"
+],
+"km": [
+"សីតុណ្ហភាពទឹកសមុទ្រប៉ុន្មាន?"
+],
+"ms": [
+"Berapa suhu air laut?"
+],
+"fil": [
+"Ano ang temperatura ng dagat?"
+],
+"pt": [
+"Qual a temperatura da água do mar?"
+],
+"de": [
+"Wie warm ist das Meerwasser?"
+],
+"fr": [
+"Quelle est la température de l'eau ?"
+],
+"it": [
+"Qual è la temperatura del mare?"
+],
+"nl": [
+"Hoe warm is het zeewater?"
+],
+"pl": [
+"Jaka jest temperatura wody?"
+],
+"tr": [
+"Deniz suyu kaç derece?"
+]
+}
+},
+"faq_jig": {
+"kind": "faq",
+"anchors": [
+"ตกหมึกใช้โยเบอร์อะไร",
+"เลือกเบอร์โยยังไง",
+"โยสีไหนดี",
+"what size squid jig should I use",
+"how to choose a squid jig",
+"best jig color for squid"
+],
+"tests": {
+"th": [
+"โย 2.5 กับ 3.0 ต่างกันยังไง",
+"น้ำลึกใช้โยหนักไหม",
+"กลางคืนใช้โยสีอะไร",
+"โยตกหมึกกล้วยเบอร์ไหน"
+],
+"en": [
+"egi size for deep water",
+"which jig weight for squid at night",
+"glow or natural color jig"
+],
+"ja": [
+"エギは何号がいいですか？"
+],
+"zh": [
+"钓鱿鱼用几号木虾？"
+],
+"vi": [
+"Câu mực dùng mồi giả cỡ nào?"
+],
+"id": [
+"Pakai egi ukuran berapa untuk cumi?"
+],
+"ko": [
+"오징어 에기 몇 호 써야 해요?"
+],
+"es": [
+"¿Qué tamaño de jibionera uso para calamar?"
+],
+"my": [
+"ပြည်ကြီးငါး မျှားဖို့ ဘယ်အရွယ် မျှားချိတ်သုံးရမလဲ"
+],
+"km": [
+"ស្ទូចមឹកប្រើនុយក្លែងលេខប៉ុន្មាន?"
+],
+"ms": [
+"Saiz candat sotong apa yang sesuai?"
+],
+"fil": [
+"Anong laki ng jig para sa pusit?"
+],
+"pt": [
+"Que tamanho de zagaia para lula?"
+],
+"de": [
+"Welche Tintenfisch-Jig-Größe soll ich nehmen?"
+],
+"fr": [
+"Quelle taille de turlutte pour le calamar ?"
+],
+"it": [
+"Che misura di totanara per i calamari?"
+],
+"nl": [
+"Welke maat inktvisjig moet ik gebruiken?"
+],
+"pl": [
+"Jaki rozmiar przynęty na kałamarnice?"
+],
+"tr": [
+"Kalamar için hangi boy zoka kullanmalıyım?"
+]
+}
+},
+"faq_bait": {
+"kind": "faq",
+"anchors": [
+"ใช้เหยื่ออะไรตกปลา",
+"เหยื่อสดหรือเหยื่อปลอมดี",
+"ปลาชนิดนี้กินเหยื่ออะไร",
+"what bait should I use",
+"live bait or lures",
+"what does this fish eat"
+],
+"tests": {
+"th": [
+"ตกปลากะพงใช้เหยื่ออะไรดี",
+"กุ้งเป็นใช้ได้ไหม",
+"เหยื่อปลอมแบบไหนเหมาะ",
+"ปลาเก๋าชอบกินอะไร"
+],
+"en": [
+"best lure for barracuda",
+"can I use shrimp as bait",
+"which bait for grouper"
+],
+"ja": [
+"何の餌を使えばいいですか？"
+],
+"zh": [
+"用什么鱼饵好？"
+],
+"vi": [
+"Nên dùng mồi gì để câu?"
+],
+"id": [
+"Umpan apa yang bagus?"
+],
+"ko": [
+"미끼는 뭘 써야 해요?"
+],
+"es": [
+"¿Qué cebo debo usar?"
+],
+"my": [
+"ဘာ အစာ သုံးရမလဲ"
+],
+"km": [
+"គួរប្រើនុយអ្វី?"
+],
+"ms": [
+"Umpan apa yang terbaik?"
+],
+"fil": [
+"Anong pain ang dapat gamitin?"
+],
+"pt": [
+"Qual isca devo usar?"
+],
+"de": [
+"Welchen Köder soll ich benutzen?"
+],
+"fr": [
+"Quel appât dois-je utiliser ?"
+],
+"it": [
+"Che esca devo usare?"
+],
+"nl": [
+"Welk aas moet ik gebruiken?"
+],
+"pl": [
+"Jakiej przynęty użyć?"
+],
+"tr": [
+"Hangi yemi kullanmalıyım?"
+]
+}
+},
+"faq_species": {
+"kind": "faq",
+"anchors": [
+"ปลานี้ชื่ออะไร",
+"ข้อมูลปลาชนิดนี้",
+"ปลาชนิดนี้กินได้ไหม",
+"what fish is this",
+"tell me about this species",
+"is this fish safe to eat"
+],
+"tests": {
+"th": [
+"ปลาอินทรีย์ตัวโตแค่ไหน",
+"ปลาตัวนี้มีพิษไหม",
+"ปลาสากต่างจากปลาอินทรีย์ยังไง",
+"ชื่อวิทยาศาสตร์ของปลาเก๋า"
+],
+"en": [
+"how big does a mackerel get",
+"is this fish poisonous",
+"scientific name of red snapper"
+],
+"ja": [
+"この魚の名前は？"
+],
+"zh": [
+"这是什么鱼？"
+],
+"vi": [
+"Đây là cá gì?"
+],
+"id": [
+"Ini ikan apa?"
+],
+"ko": [
+"이 물고기 이름이 뭐예요?"
+],
+"es": [
+"¿Qué pez es este?"
+],
+"my": [
+"ဒါ ဘာငါးလဲ"
+],
+"km": [
+"នេះជាត្រីអ្វី?"
+],
+"ms": [
+"Ikan apa ini?"
+],
+"fil": [
+"Anong isda ito?"
+],
+"pt": [
+"Que peixe é este?"
+],
+"de": [
+"Was ist das für ein Fisch?"
+],
+"fr": [
+"Quel est ce poisson ?"
+],
+"it": [
+"Che pesce è questo?"
+],
+"nl": [
+"Wat voor vis is dit?"
+],
+"pl": [
+"Co to za ryba?"
+],
+"tr": [
+"Bu hangi balık?"
+]
+}
+},
+"faq_besttime": {
+"kind": "faq",
+"anchors": [
+"ตกปลาช่วงไหนดีที่สุด",
+"ปลากินเหยื่อตอนไหน",
+"ควรออกเรือกี่โมง",
+"what is the best time to fish",
+"when do fish bite",
+"what time should I go out"
+],
+"tests": {
+"th": [
+"เช้าหรือเย็นปลากินดีกว่า",
+"ตกหมึกต้องออกกี่ทุ่ม",
+"ฤดูไหนปลาเยอะ",
+"เดือนไหนหมึกชุม"
+],
+"en": [
+"morning or evening fishing",
+"which season is best for squid",
+"what hours are fish most active"
+],
+"ja": [
+"釣りに一番いい時間は？"
+],
+"zh": [
+"什么时候钓鱼最好？"
+],
+"vi": [
+"Giờ nào câu cá tốt nhất?"
+],
+"id": [
+"Jam berapa paling bagus mancing?"
+],
+"ko": [
+"낚시 가장 잘 되는 시간이 언제예요?"
+],
+"es": [
+"¿Cuál es la mejor hora para pescar?"
+],
+"my": [
+"ငါးမျှားဖို့ အကောင်းဆုံးအချိန် ဘယ်အချိန်လဲ"
+],
+"km": [
+"ពេលណាល្អបំផុតសម្រាប់ស្ទូចត្រី?"
+],
+"ms": [
+"Bila masa terbaik untuk memancing?"
+],
+"fil": [
+"Kailan ang pinakamagandang oras mangisda?"
+],
+"pt": [
+"Qual o melhor horário para pescar?"
+],
+"de": [
+"Wann ist die beste Zeit zum Angeln?"
+],
+"fr": [
+"Quelle est la meilleure heure pour pêcher ?"
+],
+"it": [
+"Qual è l'orario migliore per pescare?"
+],
+"nl": [
+"Wat is de beste tijd om te vissen?"
+],
+"pl": [
+"Kiedy najlepiej łowić ryby?"
+],
+"tr": [
+"Balık tutmak için en iyi saat ne?"
+]
+}
+},
+"faq_heatmap": {
+"kind": "faq",
+"anchors": [
+"สีบนแผนที่หมายถึงอะไร",
+"แผนที่ความร้อนจุดตกปลาอ่านยังไง",
+"สีแดงบนแผนที่คืออะไร",
+"what do the map colors mean",
+"how to read the fishing heatmap",
+"what does red on the map mean"
+],
+"tests": {
+"th": [
+"จุดสีเขียวแปลว่าอะไร",
+"ทำไมบางที่แผนที่เป็นสีเข้ม",
+"เปิดชั้นข้อมูลจุดปลาตรงไหน",
+"แถบสีด้านล่างคืออะไร"
+],
+"en": [
+"what does the green area mean",
+"explain the colour legend",
+"how do I turn on the fish spot layer"
+],
+"ja": [
+"地図の色は何を意味しますか？"
+],
+"zh": [
+"地图上的颜色代表什么？"
+],
+"vi": [
+"Màu trên bản đồ có nghĩa là gì?"
+],
+"id": [
+"Warna di peta artinya apa?"
+],
+"ko": [
+"지도 색깔은 무슨 뜻이에요?"
+],
+"es": [
+"¿Qué significan los colores del mapa?"
+],
+"my": [
+"မြေပုံပေါ်က အရောင်တွေ ဘာကိုဆိုလိုလဲ"
+],
+"km": [
+"ពណ៌លើផែនទីមានន័យអ្វី?"
+],
+"ms": [
+"Apa maksud warna pada peta?"
+],
+"fil": [
+"Ano ang ibig sabihin ng kulay sa mapa?"
+],
+"pt": [
+"O que significam as cores do mapa?"
+],
+"de": [
+"Was bedeuten die Farben auf der Karte?"
+],
+"fr": [
+"Que signifient les couleurs de la carte ?"
+],
+"it": [
+"Cosa significano i colori sulla mappa?"
+],
+"nl": [
+"Wat betekenen de kleuren op de kaart?"
+],
+"pl": [
+"Co oznaczają kolory na mapie?"
+],
+"tr": [
+"Haritadaki renkler ne anlama geliyor?"
+]
+}
+},
+"faq_navigate": {
+"kind": "faq",
+"anchors": [
+"นำทางไปจุดตกปลายังไง",
+"ใช้ GPS ในแอปยังไง",
+"จุดนี้ห่างจากฝั่งกี่ไมล์",
+"how do I navigate to a spot",
+"how to use GPS in the app",
+"how far is this spot from shore"
+],
+"tests": {
+"th": [
+"พาไปพิกัดนี้หน่อย",
+"เข็มทิศใช้ยังไง",
+"ทำไม GPS ไม่ขึ้นตำแหน่ง",
+"ต้องแล่นเรือไปทางไหน"
+],
+"en": [
+"take me to these coordinates",
+"my location is not showing",
+"how to use the compass"
+],
+"ja": [
+"ポイントまでのナビ方法は？"
+],
+"zh": [
+"怎么导航到钓点？"
+],
+"vi": [
+"Làm sao dẫn đường tới điểm câu?"
+],
+"id": [
+"Cara navigasi ke titik mancing?"
+],
+"ko": [
+"포인트까지 길안내는 어떻게 해요?"
+],
+"es": [
+"¿Cómo navego hasta el punto de pesca?"
+],
+"my": [
+"ငါးမျှားနေရာကို ဘယ်လို လမ်းညွှန်ရမလဲ"
+],
+"km": [
+"តើធ្វើដូចម្តេចដើម្បីនាំផ្លូវទៅកន្លែងស្ទូច?"
+],
+"ms": [
+"Bagaimana navigasi ke lokasi memancing?"
+],
+"fil": [
+"Paano mag-navigate papunta sa pwesto?"
+],
+"pt": [
+"Como navegar até o ponto de pesca?"
+],
+"de": [
+"Wie navigiere ich zum Angelplatz?"
+],
+"fr": [
+"Comment naviguer vers le coin de pêche ?"
+],
+"it": [
+"Come navigo fino al punto di pesca?"
+],
+"nl": [
+"Hoe navigeer ik naar de visstek?"
+],
+"pl": [
+"Jak nawigować do łowiska?"
+],
+"tr": [
+"Balık noktasına nasıl giderim?"
+]
+}
+},
+"faq_plan": {
+"kind": "faq",
+"anchors": [
+"วางแผนออกทะเลในแอปยังไง",
+"แท็บวางแผนใช้ทำอะไร",
+"ดูพยากรณ์หลายวันล่วงหน้า",
+"how do I plan a fishing trip",
+"what is the plan tab for",
+"forecast for the next few days"
+],
+"tests": {
+"th": [
+"อยากดูว่าเสาร์อาทิตย์นี้ไปได้ไหม",
+"ดูล่วงหน้า 7 วันตรงไหน",
+"เลือกวันออกเรือที่ดีที่สุด",
+"ตั้งทริปล่วงหน้าได้ไหม"
+],
+"en": [
+"can I check next weekend",
+"where is the 7 day forecast",
+"pick the best day for my trip"
+],
+"ja": [
+"釣行計画の立て方は？"
+],
+"zh": [
+"怎么规划出海行程？"
+],
+"vi": [
+"Lên kế hoạch chuyến câu thế nào?"
+],
+"id": [
+"Bagaimana merencanakan trip mancing?"
+],
+"ko": [
+"낚시 일정은 어떻게 짜요?"
+],
+"es": [
+"¿Cómo planifico una salida de pesca?"
+],
+"my": [
+"ငါးမျှားခရီး ဘယ်လို စီစဉ်ရမလဲ"
+],
+"km": [
+"រៀបចំផែនការដំណើរស្ទូចត្រីយ៉ាងដូចម្តេច?"
+],
+"ms": [
+"Bagaimana merancang trip memancing?"
+],
+"fil": [
+"Paano magplano ng fishing trip?"
+],
+"pt": [
+"Como planejo uma pescaria?"
+],
+"de": [
+"Wie plane ich einen Angelausflug?"
+],
+"fr": [
+"Comment planifier une sortie de pêche ?"
+],
+"it": [
+"Come pianifico un'uscita di pesca?"
+],
+"nl": [
+"Hoe plan ik een vistrip?"
+],
+"pl": [
+"Jak zaplanować wyprawę na ryby?"
+],
+"tr": [
+"Balık gezisini nasıl planlarım?"
+]
+}
+},
+"faq_savespot": {
+"kind": "faq",
+"anchors": [
+"บันทึกจุดตกปลายังไง",
+"ปักหมุดตำแหน่งไว้",
+"จุดที่เซฟไว้อยู่ไหน",
+"how do I save a fishing spot",
+"pin a location on the map",
+"where are my saved spots"
+],
+"tests": {
+"th": [
+"อยากจำหมายนี้ไว้",
+"ลบหมุดที่ปักไว้ยังไง",
+"แชร์จุดให้เพื่อนได้ไหม",
+"หมายที่บันทึกไว้หายไปไหน"
+],
+"en": [
+"mark this place as a favourite",
+"delete a saved pin",
+"share my spot with a friend"
+],
+"ja": [
+"ポイントを保存するには？"
+],
+"zh": [
+"怎么保存钓点？"
+],
+"vi": [
+"Lưu điểm câu như thế nào?"
+],
+"id": [
+"Cara menyimpan titik mancing?"
+],
+"ko": [
+"포인트 저장은 어떻게 해요?"
+],
+"es": [
+"¿Cómo guardo un punto de pesca?"
+],
+"my": [
+"ငါးမျှားနေရာကို ဘယ်လို သိမ်းရမလဲ"
+],
+"km": [
+"រក្សាទុកកន្លែងស្ទូចយ៉ាងដូចម្តេច?"
+],
+"ms": [
+"Bagaimana simpan lokasi memancing?"
+],
+"fil": [
+"Paano i-save ang pwesto?"
+],
+"pt": [
+"Como salvo um ponto de pesca?"
+],
+"de": [
+"Wie speichere ich einen Angelplatz?"
+],
+"fr": [
+"Comment enregistrer un coin de pêche ?"
+],
+"it": [
+"Come salvo un punto di pesca?"
+],
+"nl": [
+"Hoe sla ik een visstek op?"
+],
+"pl": [
+"Jak zapisać łowisko?"
+],
+"tr": [
+"Balık noktasını nasıl kaydederim?"
+]
+}
+},
+"faq_language": {
+"kind": "faq",
+"anchors": [
+"เปลี่ยนภาษายังไง",
+"ตั้งค่าภาษาในแอป",
+"แอปมีภาษาอะไรบ้าง",
+"how do I change the language",
+"language settings",
+"which languages are supported"
+],
+"tests": {
+"th": [
+"อยากได้เมนูภาษาอังกฤษ",
+"ทำไมแอปขึ้นภาษาอื่น",
+"เปลี่ยนเป็นภาษาไทย",
+"มีภาษาญี่ปุ่นไหม"
+],
+"en": [
+"switch the app to Thai",
+"why is the app in another language",
+"is Korean available"
+],
+"ja": [
+"言語を変更するには？"
+],
+"zh": [
+"怎么切换语言？"
+],
+"vi": [
+"Đổi ngôn ngữ thế nào?"
+],
+"id": [
+"Cara ganti bahasa?"
+],
+"ko": [
+"언어는 어떻게 바꿔요?"
+],
+"es": [
+"¿Cómo cambio el idioma?"
+],
+"my": [
+"ဘာသာစကား ဘယ်လို ပြောင်းရမလဲ"
+],
+"km": [
+"តើប្តូរភាសាដោយរបៀបណា?"
+],
+"ms": [
+"Bagaimana tukar bahasa?"
+],
+"fil": [
+"Paano palitan ang wika?"
+],
+"pt": [
+"Como mudo o idioma?"
+],
+"de": [
+"Wie ändere ich die Sprache?"
+],
+"fr": [
+"Comment changer la langue ?"
+],
+"it": [
+"Come cambio la lingua?"
+],
+"nl": [
+"Hoe verander ik de taal?"
+],
+"pl": [
+"Jak zmienić język?"
+],
+"tr": [
+"Dili nasıl değiştiririm?"
+]
+}
+},
+"faq_premium": {
+"kind": "faq",
+"anchors": [
+"สมัครพรีเมียมราคาเท่าไหร่",
+"ปิดโฆษณายังไง",
+"ยกเลิกการสมัครสมาชิก",
+"how much is premium",
+"how do I remove ads",
+"cancel my subscription"
+],
+"tests": {
+"th": [
+"เสียเงินแล้วได้อะไรเพิ่ม",
+"ซื้อแล้วแต่ยังมีโฆษณา",
+"ขอคืนเงินได้ไหม",
+"จ่ายรายเดือนหรือรายปี"
+],
+"en": [
+"what do paid users get",
+"I paid but still see ads",
+"can I get a refund"
+],
+"ja": [
+"プレミアムの料金は？"
+],
+"zh": [
+"会员多少钱？"
+],
+"vi": [
+"Gói premium giá bao nhiêu?"
+],
+"id": [
+"Harga premium berapa?"
+],
+"ko": [
+"프리미엄 가격이 얼마예요?"
+],
+"es": [
+"¿Cuánto cuesta premium?"
+],
+"my": [
+"ပရီမီယံ ဈေးနှုန်း ဘယ်လောက်လဲ"
+],
+"km": [
+"Premium តម្លៃប៉ុន្មាន?"
+],
+"ms": [
+"Berapa harga premium?"
+],
+"fil": [
+"Magkano ang premium?"
+],
+"pt": [
+"Quanto custa o premium?"
+],
+"de": [
+"Was kostet Premium?"
+],
+"fr": [
+"Combien coûte le premium ?"
+],
+"it": [
+"Quanto costa il premium?"
+],
+"nl": [
+"Wat kost premium?"
+],
+"pl": [
+"Ile kosztuje premium?"
+],
+"tr": [
+"Premium ne kadar?"
+]
+}
+},
+"faq_account": {
+"kind": "faq",
+"anchors": [
+"เข้าสู่ระบบยังไง",
+"ทำไมโดนออกจากระบบ",
+"บัญชีถูกใช้ที่เครื่องอื่น",
+"how do I sign in",
+"why was I logged out",
+"account signed in on another device"
+],
+"tests": {
+"th": [
+"ล็อกอินไม่ได้",
+"ย้ายไปมือถือเครื่องใหม่ต้องทำยังไง",
+"ลืมบัญชีที่ใช้สมัคร",
+"ลบบัญชีได้ไหม"
+],
+"en": [
+"I can't log in",
+"moving to a new phone",
+"delete my account"
+],
+"ja": [
+"ログインできません"
+],
+"zh": [
+"怎么登录账号？"
+],
+"vi": [
+"Không đăng nhập được"
+],
+"id": [
+"Tidak bisa masuk akun"
+],
+"ko": [
+"로그인이 안 돼요"
+],
+"es": [
+"No puedo iniciar sesión"
+],
+"my": [
+"အကောင့်ဝင်လို့ မရဘူး"
+],
+"km": [
+"ខ្ញុំមិនអាចចូលគណនីបានទេ"
+],
+"ms": [
+"Saya tidak boleh log masuk"
+],
+"fil": [
+"Hindi ako makapag-log in"
+],
+"pt": [
+"Não consigo entrar na conta"
+],
+"de": [
+"Ich kann mich nicht anmelden"
+],
+"fr": [
+"Je n'arrive pas à me connecter"
+],
+"it": [
+"Non riesco ad accedere"
+],
+"nl": [
+"Ik kan niet inloggen"
+],
+"pl": [
+"Nie mogę się zalogować"
+],
+"tr": [
+"Giriş yapamıyorum"
+]
+}
+},
+"faq_offline": {
+"kind": "faq",
+"anchors": [
+"ไม่มีเน็ตใช้แอปได้ไหม",
+"ใช้ออฟไลน์กลางทะเลได้ไหม",
+"โหลดข้อมูลเก็บไว้ก่อนออกเรือ",
+"does the app work offline",
+"no internet at sea",
+"download data before my trip"
+],
+"tests": {
+"th": [
+"สัญญาณมือถือหายกลางทะเลจะเป็นยังไง",
+"แผนที่ยังขึ้นไหมถ้าไม่มีเน็ต",
+"ใช้เน็ตเยอะไหม",
+"เก็บพยากรณ์ไว้ดูตอนไม่มีสัญญาณ"
+],
+"en": [
+"what happens with no signal",
+"can I see the map without data",
+"how much data does it use"
+],
+"ja": [
+"オフラインで使えますか？"
+],
+"zh": [
+"没有网络能用吗？"
+],
+"vi": [
+"Không có mạng có dùng được không?"
+],
+"id": [
+"Bisa dipakai tanpa internet?"
+],
+"ko": [
+"인터넷 없이 쓸 수 있어요?"
+],
+"es": [
+"¿Funciona sin internet?"
+],
+"my": [
+"အင်တာနက် မရှိဘဲ သုံးလို့ရလား"
+],
+"km": [
+"អាចប្រើដោយគ្មានអ៊ីនធឺណិតបានទេ?"
+],
+"ms": [
+"Boleh guna tanpa internet?"
+],
+"fil": [
+"Gumagana ba ito nang walang internet?"
+],
+"pt": [
+"Funciona sem internet?"
+],
+"de": [
+"Funktioniert die App offline?"
+],
+"fr": [
+"L'appli fonctionne-t-elle hors ligne ?"
+],
+"it": [
+"Funziona senza internet?"
+],
+"nl": [
+"Werkt de app zonder internet?"
+],
+"pl": [
+"Czy działa bez internetu?"
+],
+"tr": [
+"İnternetsiz çalışır mı?"
+]
+}
+},
+"faq_safety": {
+"kind": "faq",
+"anchors": [
+"อุปกรณ์ความปลอดภัยที่ต้องมีบนเรือ",
+"เกิดเหตุฉุกเฉินกลางทะเลโทรเบอร์อะไร",
+"ต้องใส่เสื้อชูชีพไหม",
+"what safety gear do I need on a boat",
+"emergency number at sea",
+"do I need a life jacket"
+],
+"tests": {
+"th": [
+"เรือเสียกลางทะเลทำยังไง",
+"คนตกน้ำต้องทำอะไร",
+"ต้องพกวิทยุไหม",
+"เบอร์ศูนย์กู้ภัยทางทะเล"
+],
+"en": [
+"engine failure at sea what to do",
+"man overboard procedure",
+"who do I call for rescue"
+],
+"ja": [
+"海で緊急時の連絡先は？"
+],
+"zh": [
+"海上遇险打什么电话？"
+],
+"vi": [
+"Gặp nạn trên biển gọi số nào?"
+],
+"id": [
+"Nomor darurat di laut?"
+],
+"ko": [
+"바다에서 긴급 상황 때 어디로 연락해요?"
+],
+"es": [
+"¿A qué número llamo en una emergencia en el mar?"
+],
+"my": [
+"ပင်လယ်ပေါ်မှာ အရေးပေါ်ဖြစ်ရင် ဘယ်နံပါတ် ခေါ်ရမလဲ"
+],
+"km": [
+"បើមានអាសន្ននៅសមុទ្រហៅលេខអ្វី?"
+],
+"ms": [
+"Nombor kecemasan di laut?"
+],
+"fil": [
+"Anong numero ang tatawagan sa emergency sa dagat?"
+],
+"pt": [
+"Qual número ligar numa emergência no mar?"
+],
+"de": [
+"Welche Notrufnummer gilt auf See?"
+],
+"fr": [
+"Quel numéro appeler en cas d'urgence en mer ?"
+],
+"it": [
+"Che numero chiamo per un'emergenza in mare?"
+],
+"nl": [
+"Welk nummer bel ik bij nood op zee?"
+],
+"pl": [
+"Jaki numer alarmowy na morzu?"
+],
+"tr": [
+"Denizde acil durumda hangi numarayı ararım?"
+]
+}
+}
+}
