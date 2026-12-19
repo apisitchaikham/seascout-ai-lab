@@ -4,6 +4,7 @@ important, how often the app still picks the right topic."""
 import json, sys, time, pathlib, collections
 import numpy as np
 from faster_whisper import WhisperModel
+import soundfile as sf
 AUD = pathlib.Path(sys.argv[1]); DATA = pathlib.Path(sys.argv[2]); OUT = pathlib.Path(sys.argv[3]); SIZE = sys.argv[4]; MATCH = sys.argv[5]
 OUT.mkdir(parents=True, exist_ok=True)
 idx = json.load(open(AUD/'index.json')); T = json.load(open(DATA/'topics.json')); topics = list(T)
@@ -21,7 +22,7 @@ res = {}
 for cond in ('clean', 'noisy'):
     rows = []; t0 = time.time()
     for it in idx:
-        segs, _ = asr.transcribe(str(AUD/f"{it['i']:04d}_{cond}.wav"), language=WL.get(it['lang'], it['lang']), beam_size=1, vad_filter=False)
+        segs, _ = asr.transcribe(sf.read(AUD/f"{it['i']:04d}_{cond}.wav", dtype="float32")[0], language=WL.get(it['lang'], it['lang']), beam_size=1, vad_filter=False)
         txt = ''.join(s.text for s in segs).strip()
         rows.append({**it, 'heard': txt, 'cer': round(cer(it['q'].lower(), txt.lower()), 3)})
     res[cond] = {'sec': round(time.time()-t0), 'rows': rows, 'by_matcher': {}}

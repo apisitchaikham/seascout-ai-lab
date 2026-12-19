@@ -30,7 +30,7 @@ jobs:
         with: {python-version: '3.12'}
       - uses: actions/download-artifact@v4
         with: {name: audio, path: audio}
-      - run: pip install -q faster-whisper "model2vec[sparse]" huggingface_hub numpy scipy sentence-transformers
+      - run: pip install -q faster-whisper soundfile "model2vec[sparse]" huggingface_hub numpy scipy sentence-transformers
       - run: python lab/speech_test.py audio data out ${{ matrix.size }} ${{ github.event.inputs.match }}
       - uses: actions/upload-artifact@v4
         with: {name: 'speech-${{ matrix.size }}', path: out, retention-days: 3}
