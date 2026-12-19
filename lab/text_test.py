@@ -82,3 +82,30 @@ def dense(name, repo, prefix='', st=False):
 if 'blink' in WHICH: dense('blink64', 'minishlab/blink-multilingual-64M')
 if 'potion' in WHICH: dense('potion128', 'minishlab/potion-multilingual-128M')
 if 'e5small' in WHICH: dense('e5small', 'intfloat/multilingual-e5-small', 'query: ', st=True)
+
+if 'blinkvar' in WHICH:
+    from model2vec import StaticModel
+    from model2vec.sparse import SparseStaticModel
+    p = snapshot_download('minishlab/blink-multilingual-64M', allow_patterns=['*.json', '*.safetensors', '*.txt'])
+    m = StaticModel.from_pretrained(p); E0 = np.asarray(m.embedding, dtype=np.float32).copy(); V, d = E0.shape
+    print('blink embedding', E0.shape, 'normalize', getattr(m, 'normalize', None), flush=True)
+    C = np.cov(E0[np.random.default_rng(0).choice(V, min(V, 60000), replace=False)].T); w, U = np.linalg.eigh(C); U = U[:, ::-1]
+    def run(name, E, mb):
+        m.embedding = E
+        enc = lambda xs: (lambda e: e/np.linalg.norm(e, axis=1, keepdims=True).clip(1e-9))(m.encode(xs))
+        EA = enc(A); evaluate(name, lambda qs: enc(qs) @ EA.T, mb)
+        return enc, EA
+    def q8(E):
+        s = np.abs(E).max(1, keepdims=True)/127; return (np.round(E/s.clip(1e-12)).clip(-127, 127)*s).astype(np.float32)
+    run('blink_int8_256d', q8(E0), round(V*d/1e6, 1))
+    for k in (128, 64):
+        P = (E0 - E0.mean(0)) @ U[:, :k]
+        run(f'blink_int8_{k}d', q8(P.astype(np.float32)), round(V*k/1e6, 1))
+    # hybrid: blink (int8 256d) + shimmer, scores z-normalised per question
+    encb, EB = run('blink_int8_256d_again', q8(E0), round(V*d/1e6, 1))
+    sm = SparseStaticModel.from_pretrained(snapshot_download('minishlab/shimmer-multilingual')); SD = sm.encode_document(A)
+    def hyb(qs):
+        a = encb(qs) @ EB.T; b = (sm.encode_query(qs) @ SD.T).toarray()
+        z = lambda x: (x - x.mean(1, keepdims=True))/x.std(1, keepdims=True).clip(1e-9)
+        return z(a) + 0.5*z(b)
+    evaluate('hybrid_blink_shimmer', hyb, round(V*d/1e6 + 33.8, 1))

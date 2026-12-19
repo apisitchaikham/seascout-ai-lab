@@ -44,6 +44,6 @@ jobs:
         with: {pattern: 'speech-*', path: /tmp/sp, merge-multiple: true}
       - run: |
           git config user.name lab-bot; git config user.email lab-bot@users.noreply.github.com
-          git fetch --depth 1 origin results && git checkout -B results origin/results || git checkout -B results
+          if git fetch --depth 1 origin results; then git checkout -f -B results origin/results; else git checkout -f --orphan results && git rm -rf -q . && git clean -fdq; fi
           mkdir -p results; cp /tmp/sp/*.json results/ || true
           git add results; git commit -m "speech test ${GITHUB_SHA::7}" || exit 0; git push origin results
