@@ -1,0 +1,19 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 10 files:  80%|████████  | 8/10 [00:00<00:00, 58.18it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 19.02it/s]
+shimmer: 42.0%  size 33.8 MB  0.38 ms/q  th:55 en:47 ja:36 zh:32 vi:27 id:59 ko:32 es:45 my:23 km:27 ms:59 fil:50 pt:45 de:36 fr:27 it:45 nl:45 pl:27 tr:32
+shimmer_joined: 45.1%  size 33.8 MB  0.38 ms/q  th:57 en:58 ja:41 zh:32 vi:27 id:45 ko:32 es:45 my:36 km:32 ms:55 fil:59 pt:45 de:41 fr:27 it:41 nl:45 pl:32 tr:45
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  75%|███████▌  | 3/4 [00:00<00:00,  9.77it/s]Fetching 4 files: 100%|██████████| 4/4 [00:01<00:00,  2.24it/s]Fetching 4 files: 100%|██████████| 4/4 [00:01<00:00,  2.71it/s]
+blink64: 77.3%  size 267.6 MB  0.03 ms/q  th:53 en:56 ja:91 zh:95 vi:91 id:86 ko:82 es:91 my:86 km:82 ms:82 fil:86 pt:91 de:86 fr:82 it:77 nl:95 pl:82 tr:86
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files:  71%|███████▏  | 5/7 [00:00<00:00, 42.88it/s]Fetching 7 files: 100%|██████████| 7/7 [00:02<00:00,  3.47it/s]
+potion128: 67.6%  size 537.3 MB  0.06 ms/q  th:65 en:62 ja:73 zh:77 vi:73 id:77 ko:55 es:86 my:41 km:68 ms:68 fil:73 pt:82 de:64 fr:73 it:68 nl:77 pl:59 tr:64
+Fetching 43 files:   0%|          | 0/43 [00:00<?, ?it/s]Fetching 43 files:  33%|███▎      | 14/43 [00:00<00:00, 139.37it/s]Fetching 43 files:  67%|██████▋   | 29/43 [00:00<00:00, 143.12it/s]Fetching 43 files: 100%|██████████| 43/43 [00:06<00:00,  7.15it/s] 
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4376.24it/s]
+e5small: 79.4%  size 2280.2 MB  18.13 ms/q  th:62 en:67 ja:82 zh:86 vi:68 id:86 ko:68 es:100 my:68 km:77 ms:95 fil:95 pt:91 de:91 fr:95 it:86 nl:91 pl:86 tr:86
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 1098.92it/s]
+blink embedding (250000, 256) normalize True
+blink_int8_256d: 77.3%  size 64.0 MB  0.03 ms/q  th:53 en:56 ja:91 zh:95 vi:91 id:86 ko:82 es:91 my:86 km:82 ms:82 fil:86 pt:91 de:86 fr:82 it:77 nl:95 pl:82 tr:86
+blink_int8_128d: 75.9%  size 32.0 MB  0.03 ms/q  th:50 en:61 ja:91 zh:91 vi:86 id:82 ko:82 es:91 my:77 km:95 ms:77 fil:82 pt:91 de:91 fr:77 it:73 nl:91 pl:82 tr:82
+blink_int8_64d: 71.2%  size 16.0 MB  0.03 ms/q  th:49 en:61 ja:77 zh:86 vi:86 id:86 ko:73 es:95 my:77 km:77 ms:77 fil:68 pt:95 de:77 fr:73 it:73 nl:73 pl:73 tr:64
+blink_int8_256d_again: 77.3%  size 64.0 MB  0.03 ms/q  th:53 en:56 ja:91 zh:95 vi:91 id:86 ko:82 es:91 my:86 km:82 ms:82 fil:86 pt:91 de:86 fr:82 it:77 nl:95 pl:82 tr:86
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 1016.97it/s]
+hybrid_blink_shimmer: 68.0%  size 97.8 MB  0.75 ms/q  th:53 en:53 ja:68 zh:91 vi:82 id:82 ko:64 es:82 my:55 km:68 ms:82 fil:68 pt:82 de:77 fr:64 it:68 nl:91 pl:64 tr:73

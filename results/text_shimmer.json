@@ -1,0 +1,2192 @@
+{
+ "model": "shimmer",
+ "note": "sparse, anchors as separate docs",
+ "size_mb": 33.8,
+ "n": 528,
+ "accuracy": 42.0,
+ "per_lang": {
+  "th": {
+   "ok": 48,
+   "n": 88,
+   "pct": 55
+  },
+  "en": {
+   "ok": 31,
+   "n": 66,
+   "pct": 47
+  },
+  "ja": {
+   "ok": 8,
+   "n": 22,
+   "pct": 36
+  },
+  "zh": {
+   "ok": 7,
+   "n": 22,
+   "pct": 32
+  },
+  "vi": {
+   "ok": 6,
+   "n": 22,
+   "pct": 27
+  },
+  "id": {
+   "ok": 13,
+   "n": 22,
+   "pct": 59
+  },
+  "ko": {
+   "ok": 7,
+   "n": 22,
+   "pct": 32
+  },
+  "es": {
+   "ok": 10,
+   "n": 22,
+   "pct": 45
+  },
+  "my": {
+   "ok": 5,
+   "n": 22,
+   "pct": 23
+  },
+  "km": {
+   "ok": 6,
+   "n": 22,
+   "pct": 27
+  },
+  "ms": {
+   "ok": 13,
+   "n": 22,
+   "pct": 59
+  },
+  "fil": {
+   "ok": 11,
+   "n": 22,
+   "pct": 50
+  },
+  "pt": {
+   "ok": 10,
+   "n": 22,
+   "pct": 45
+  },
+  "de": {
+   "ok": 8,
+   "n": 22,
+   "pct": 36
+  },
+  "fr": {
+   "ok": 6,
+   "n": 22,
+   "pct": 27
+  },
+  "it": {
+   "ok": 10,
+   "n": 22,
+   "pct": 45
+  },
+  "nl": {
+   "ok": 10,
+   "n": 22,
+   "pct": 45
+  },
+  "pl": {
+   "ok": 6,
+   "n": 22,
+   "pct": 27
+  },
+  "tr": {
+   "ok": 7,
+   "n": 22,
+   "pct": 32
+  }
+ },
+ "oos_n": 20,
+ "sweep": [
+  {
+   "thr": 0.0,
+   "correct_answered": 222,
+   "wrong_answered": 306,
+   "oos_rejected": 0
+  },
+  {
+   "thr": 0.037586018722504416,
+   "correct_answered": 222,
+   "wrong_answered": 297,
+   "oos_rejected": 5
+  },
+  {
+   "thr": 0.1573343724012375,
+   "correct_answered": 222,
+   "wrong_answered": 295,
+   "oos_rejected": 7
+  },
+  {
+   "thr": 0.30973005294799805,
+   "correct_answered": 221,
+   "wrong_answered": 279,
+   "oos_rejected": 10
+  },
+  {
+   "thr": 0.30973005294799805,
+   "correct_answered": 221,
+   "wrong_answered": 279,
+   "oos_rejected": 10
+  },
+  {
+   "thr": 0.30973005294799805,
+   "correct_answered": 221,
+   "wrong_answered": 279,
+   "oos_rejected": 10
+  },
+  {
+   "thr": 0.30973005294799805,
+   "correct_answered": 221,
+   "wrong_answered": 279,
+   "oos_rejected": 10
+  },
+  {
+   "thr": 0.30973005294799805,
+   "correct_answered": 221,
+   "wrong_answered": 279,
+   "oos_rejected": 10
+  },
+  {
+   "thr": 0.30973005294799805,
+   "correct_answered": 221,
+   "wrong_answered": 279,
+   "oos_rejected": 10
+  },
+  {
+   "thr": 0.30973005294799805,
+   "correct_answered": 221,
+   "wrong_answered": 279,
+   "oos_rejected": 10
+  },
+  {
+   "thr": 0.30973005294799805,
+   "correct_answered": 221,
+   "wrong_answered": 279,
+   "oos_rejected": 10
+  },
+  {
+   "thr": 0.30973005294799805,
+   "correct_answered": 221,
+   "wrong_answered": 279,
+   "oos_rejected": 10
+  },
+  {
+   "thr": 0.39792921543121357,
+   "correct_answered": 211,
+   "wrong_answered": 163,
+   "oos_rejected": 11
+  },
+  {
+   "thr": 0.4634020924568176,
+   "correct_answered": 210,
+   "wrong_answered": 153,
+   "oos_rejected": 12
+  },
+  {
+   "thr": 0.5629759520292282,
+   "correct_answered": 205,
+   "wrong_answered": 144,
+   "oos_rejected": 13
+  },
+  {
+   "thr": 0.6357554644346237,
+   "correct_answered": 203,
+   "wrong_answered": 132,
+   "oos_rejected": 13
+  },
+  {
+   "thr": 0.7036017775535585,
+   "correct_answered": 195,
+   "wrong_answered": 127,
+   "oos_rejected": 13
+  },
+  {
+   "thr": 0.7975558042526245,
+   "correct_answered": 187,
+   "wrong_answered": 122,
+   "oos_rejected": 13
+  },
+  {
+   "thr": 0.8557298243045807,
+   "correct_answered": 180,
+   "wrong_answered": 116,
+   "oos_rejected": 15
+  },
+  {
+   "thr": 0.9258453413844111,
+   "correct_answered": 174,
+   "wrong_answered": 110,
+   "oos_rejected": 16
+  },
+  {
+   "thr": 0.9852986335754395,
+   "correct_answered": 164,
+   "wrong_answered": 107,
+   "oos_rejected": 17
+  },
+  {
+   "thr": 1.032727113366127,
+   "correct_answered": 158,
+   "wrong_answered": 99,
+   "oos_rejected": 17
+  },
+  {
+   "thr": 1.1007944822311404,
+   "correct_answered": 151,
+   "wrong_answered": 93,
+   "oos_rejected": 17
+  },
+  {
+   "thr": 1.1466028839349751,
+   "correct_answered": 147,
+   "wrong_answered": 84,
+   "oos_rejected": 18
+  },
+  {
+   "thr": 1.2008485794067383,
+   "correct_answered": 137,
+   "wrong_answered": 82,
+   "oos_rejected": 18
+  },
+  {
+   "thr": 1.2611277103424072,
+   "correct_answered": 128,
+   "wrong_answered": 76,
+   "oos_rejected": 18
+  },
+  {
+   "thr": 1.3015390515327454,
+   "correct_answered": 121,
+   "wrong_answered": 69,
+   "oos_rejected": 18
+  },
+  {
+   "thr": 1.3845454543828968,
+   "correct_answered": 114,
+   "wrong_answered": 63,
+   "oos_rejected": 19
+  },
+  {
+   "thr": 1.4518722057342532,
+   "correct_answered": 108,
+   "wrong_answered": 56,
+   "oos_rejected": 19
+  },
+  {
+   "thr": 1.4647252559661865,
+   "correct_answered": 105,
+   "wrong_answered": 55,
+   "oos_rejected": 19
+  },
+  {
+   "thr": 1.5136123895645142,
+   "correct_answered": 89,
+   "wrong_answered": 48,
+   "oos_rejected": 19
+  },
+  {
+   "thr": 1.5253444910049438,
+   "correct_answered": 85,
+   "wrong_answered": 46,
+   "oos_rejected": 19
+  },
+  {
+   "thr": 1.6012585163116455,
+   "correct_answered": 76,
+   "wrong_answered": 35,
+   "oos_rejected": 19
+  },
+  {
+   "thr": 1.7018406540155413,
+   "correct_answered": 63,
+   "wrong_answered": 32,
+   "oos_rejected": 19
+  },
+  {
+   "thr": 1.7971806526184082,
+   "correct_answered": 52,
+   "wrong_answered": 31,
+   "oos_rejected": 19
+  },
+  {
+   "thr": 1.8907186836004257,
+   "correct_answered": 47,
+   "wrong_answered": 21,
+   "oos_rejected": 19
+  },
+  {
+   "thr": 2.0229744911193848,
+   "correct_answered": 36,
+   "wrong_answered": 18,
+   "oos_rejected": 19
+  },
+  {
+   "thr": 2.1690189838409424,
+   "correct_answered": 26,
+   "wrong_answered": 16,
+   "oos_rejected": 20
+  },
+  {
+   "thr": 2.3754631757736226,
+   "correct_answered": 22,
+   "wrong_answered": 6,
+   "oos_rejected": 20
+  },
+  {
+   "thr": 2.7504419684410113,
+   "correct_answered": 11,
+   "wrong_answered": 3,
+   "oos_rejected": 20
+  },
+  {
+   "thr": 4.063743591308594,
+   "correct_answered": 1,
+   "wrong_answered": 0,
+   "oos_rejected": 20
+  }
+ ],
+ "latency_ms_median": 0.38,
+ "mistakes": [
+  {
+   "lang": "th",
+   "q": "วันนี้คลื่นกี่เมตร",
+   "want": "live_wave",
+   "got": "live_moon"
+  },
+  {
+   "lang": "en",
+   "q": "wave forecast for tomorrow",
+   "want": "live_wave",
+   "got": "faq_plan"
+  },
+  {
+   "lang": "en",
+   "q": "are the seas calm enough",
+   "want": "live_wave",
+   "got": "live_seatemp"
+  },
+  {
+   "lang": "ja",
+   "q": "今日の波の高さは？",
+   "want": "live_wave",
+   "got": "live_storm"
+  },
+  {
+   "lang": "zh",
+   "q": "现在浪有多高？",
+   "want": "live_wave",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ko",
+   "q": "지금 파도 높이가 얼마나 돼요?",
+   "want": "live_wave",
+   "got": "live_wind"
+  },
+  {
+   "lang": "es",
+   "q": "¿Qué altura tienen las olas hoy?",
+   "want": "live_wave",
+   "got": "live_storm"
+  },
+  {
+   "lang": "my",
+   "q": "ဒီနေ့ လှိုင်း ဘယ်လောက်မြင့်လဲ",
+   "want": "live_wave",
+   "got": "live_score"
+  },
+  {
+   "lang": "fil",
+   "q": "Gaano kataas ang alon ngayon?",
+   "want": "live_wave",
+   "got": "live_wind"
+  },
+  {
+   "lang": "fr",
+   "q": "Quelle est la hauteur des vagues ?",
+   "want": "live_wave",
+   "got": "live_storm"
+  },
+  {
+   "lang": "it",
+   "q": "Quanto sono alte le onde oggi?",
+   "want": "live_wave",
+   "got": "live_wind"
+  },
+  {
+   "lang": "nl",
+   "q": "Hoe hoog zijn de golven vandaag?",
+   "want": "live_wave",
+   "got": "faq_account"
+  },
+  {
+   "lang": "pl",
+   "q": "Jak wysokie są dziś fale?",
+   "want": "live_wave",
+   "got": "live_storm"
+  },
+  {
+   "lang": "tr",
+   "q": "Bugün dalgalar ne kadar yüksek?",
+   "want": "live_wave",
+   "got": "live_score"
+  },
+  {
+   "lang": "th",
+   "q": "ระดับน้ำทะเลตอนนี้เท่าไหร่",
+   "want": "live_tide",
+   "got": "live_seatemp"
+  },
+  {
+   "lang": "th",
+   "q": "น้ำเกิดน้ำตายดูยังไง",
+   "want": "live_tide",
+   "got": "live_current"
+  },
+  {
+   "lang": "en",
+   "q": "tide times this afternoon",
+   "want": "live_tide",
+   "got": "live_current"
+  },
+  {
+   "lang": "ja",
+   "q": "満潮は何時ですか？",
+   "want": "live_tide",
+   "got": "live_current"
+  },
+  {
+   "lang": "vi",
+   "q": "Mấy giờ thủy triều lên?",
+   "want": "live_tide",
+   "got": "live_storm"
+  },
+  {
+   "lang": "id",
+   "q": "Jam berapa air pasang?",
+   "want": "live_tide",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ko",
+   "q": "만조 시간이 언제예요?",
+   "want": "live_tide",
+   "got": "live_storm"
+  },
+  {
+   "lang": "es",
+   "q": "¿A qué hora es la marea alta?",
+   "want": "live_tide",
+   "got": "live_current"
+  },
+  {
+   "lang": "my",
+   "q": "ဒီရေတက်ချိန် ဘယ်အချိန်လဲ",
+   "want": "live_tide",
+   "got": "faq_species"
+  },
+  {
+   "lang": "km",
+   "q": "ទឹកជំនោរឡើងម៉ោងប៉ុន្មាន?",
+   "want": "live_tide",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ms",
+   "q": "Pukul berapa air pasang?",
+   "want": "live_tide",
+   "got": "live_storm"
+  },
+  {
+   "lang": "pt",
+   "q": "Que horas é a maré alta?",
+   "want": "live_tide",
+   "got": "live_storm"
+  },
+  {
+   "lang": "de",
+   "q": "Wann ist Hochwasser?",
+   "want": "live_tide",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fr",
+   "q": "À quelle heure est la marée haute ?",
+   "want": "live_tide",
+   "got": "live_storm"
+  },
+  {
+   "lang": "it",
+   "q": "A che ora c'è l'alta marea?",
+   "want": "live_tide",
+   "got": "live_current"
+  },
+  {
+   "lang": "nl",
+   "q": "Hoe laat is het hoogwater?",
+   "want": "live_tide",
+   "got": "faq_premium"
+  },
+  {
+   "lang": "pl",
+   "q": "O której jest przypływ?",
+   "want": "live_tide",
+   "got": "live_storm"
+  },
+  {
+   "lang": "tr",
+   "q": "Gelgit ne zaman yükselecek?",
+   "want": "live_tide",
+   "got": "live_storm"
+  },
+  {
+   "lang": "th",
+   "q": "วันนี้ลมตะวันออกหรือลมตะวันตก",
+   "want": "live_wind",
+   "got": "live_score"
+  },
+  {
+   "lang": "th",
+   "q": "ลมจะแรงขึ้นตอนบ่ายไหม",
+   "want": "live_wind",
+   "got": "live_wave"
+  },
+  {
+   "lang": "km",
+   "q": "ខ្យល់បក់ខ្លាំងប៉ុណ្ណា?",
+   "want": "live_wind",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fil",
+   "q": "Gaano kalakas ang hangin?",
+   "want": "live_wind",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fr",
+   "q": "Quelle est la force du vent ?",
+   "want": "live_wind",
+   "got": "live_storm"
+  },
+  {
+   "lang": "nl",
+   "q": "Hoe hard waait het?",
+   "want": "live_wind",
+   "got": "live_wave"
+  },
+  {
+   "lang": "pl",
+   "q": "Jak silny jest wiatr?",
+   "want": "live_wind",
+   "got": "live_storm"
+  },
+  {
+   "lang": "th",
+   "q": "เมฆฝนฟ้าคะนองจะมาตอนไหน",
+   "want": "live_storm",
+   "got": "faq_premium"
+  },
+  {
+   "lang": "th",
+   "q": "อากาศแย่ไหมพรุ่งนี้",
+   "want": "live_storm",
+   "got": "live_wave"
+  },
+  {
+   "lang": "th",
+   "q": "ควรงดออกเรือมั้ย",
+   "want": "live_storm",
+   "got": "faq_besttime"
+  },
+  {
+   "lang": "en",
+   "q": "weather forecast for my trip",
+   "want": "live_storm",
+   "got": "faq_offline"
+  },
+  {
+   "lang": "en",
+   "q": "should I stay in port today",
+   "want": "live_storm",
+   "got": "live_score"
+  },
+  {
+   "lang": "ja",
+   "q": "台風は来ますか？",
+   "want": "live_storm",
+   "got": "live_wind"
+  },
+  {
+   "lang": "ja",
+   "q": "今日の月齢は？",
+   "want": "live_moon",
+   "got": "live_storm"
+  },
+  {
+   "lang": "zh",
+   "q": "今天是农历几号？",
+   "want": "live_moon",
+   "got": "live_storm"
+  },
+  {
+   "lang": "vi",
+   "q": "Hôm nay trăng tròn chưa?",
+   "want": "live_moon",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ko",
+   "q": "오늘 달 모양이 어때요?",
+   "want": "live_moon",
+   "got": "live_storm"
+  },
+  {
+   "lang": "my",
+   "q": "ဒီနေ့ လ ဘယ်အဆင့်လဲ",
+   "want": "live_moon",
+   "got": "faq_species"
+  },
+  {
+   "lang": "km",
+   "q": "ថ្ងៃនេះព្រះចន្ទពេញបូណ៌មីទេ?",
+   "want": "live_moon",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fil",
+   "q": "Kabilugan ba ng buwan ngayong gabi?",
+   "want": "live_moon",
+   "got": "live_storm"
+  },
+  {
+   "lang": "de",
+   "q": "Welche Mondphase haben wir?",
+   "want": "live_moon",
+   "got": "live_storm"
+  },
+  {
+   "lang": "nl",
+   "q": "Welke maanfase is het?",
+   "want": "live_moon",
+   "got": "live_storm"
+  },
+  {
+   "lang": "tr",
+   "q": "Ay hangi evrede?",
+   "want": "live_moon",
+   "got": "live_storm"
+  },
+  {
+   "lang": "th",
+   "q": "น้ำไหลแรงหรือเปล่า",
+   "want": "live_current",
+   "got": "live_wave"
+  },
+  {
+   "lang": "th",
+   "q": "น้ำนิ่งตอนกี่โมง",
+   "want": "live_current",
+   "got": "live_tide"
+  },
+  {
+   "lang": "en",
+   "q": "when is slack water",
+   "want": "live_current",
+   "got": "live_seatemp"
+  },
+  {
+   "lang": "en",
+   "q": "is the water moving fast today",
+   "want": "live_current",
+   "got": "live_seatemp"
+  },
+  {
+   "lang": "zh",
+   "q": "今天水流急吗？",
+   "want": "live_current",
+   "got": "live_storm"
+  },
+  {
+   "lang": "vi",
+   "q": "Dòng chảy hôm nay mạnh không?",
+   "want": "live_current",
+   "got": "live_storm"
+  },
+  {
+   "lang": "id",
+   "q": "Arus laut hari ini kuat?",
+   "want": "live_current",
+   "got": "live_wave"
+  },
+  {
+   "lang": "ko",
+   "q": "오늘 조류가 센가요?",
+   "want": "live_current",
+   "got": "live_storm"
+  },
+  {
+   "lang": "es",
+   "q": "¿Qué tan fuerte es la corriente?",
+   "want": "live_current",
+   "got": "live_storm"
+  },
+  {
+   "lang": "my",
+   "q": "ရေစီးကြောင်း ပြင်းလား",
+   "want": "live_current",
+   "got": "live_storm"
+  },
+  {
+   "lang": "km",
+   "q": "ចរន្តទឹកខ្លាំងទេថ្ងៃនេះ?",
+   "want": "live_current",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ms",
+   "q": "Arus laut kuat tak hari ini?",
+   "want": "live_current",
+   "got": "live_wave"
+  },
+  {
+   "lang": "fil",
+   "q": "Malakas ba ang agos ngayon?",
+   "want": "live_current",
+   "got": "live_wind"
+  },
+  {
+   "lang": "pt",
+   "q": "A corrente está forte hoje?",
+   "want": "live_current",
+   "got": "live_storm"
+  },
+  {
+   "lang": "de",
+   "q": "Wie stark ist die Strömung?",
+   "want": "live_current",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fr",
+   "q": "Le courant est-il fort aujourd'hui ?",
+   "want": "live_current",
+   "got": "live_storm"
+  },
+  {
+   "lang": "it",
+   "q": "La corrente è forte oggi?",
+   "want": "live_current",
+   "got": "live_storm"
+  },
+  {
+   "lang": "pl",
+   "q": "Czy prąd jest dziś silny?",
+   "want": "live_current",
+   "got": "live_storm"
+  },
+  {
+   "lang": "tr",
+   "q": "Akıntı bugün güçlü mü?",
+   "want": "live_current",
+   "got": "live_score"
+  },
+  {
+   "lang": "th",
+   "q": "วันไหนในสัปดาห์นี้ปลากินดีสุด",
+   "want": "live_score",
+   "got": "faq_species"
+  },
+  {
+   "lang": "th",
+   "q": "จุดนี้น่าไปไหม",
+   "want": "live_score",
+   "got": "faq_navigate"
+  },
+  {
+   "lang": "th",
+   "q": "ทำไมคะแนนวันนี้ต่ำ",
+   "want": "live_score",
+   "got": "live_current"
+  },
+  {
+   "lang": "en",
+   "q": "best day this week to fish",
+   "want": "live_score",
+   "got": "faq_besttime"
+  },
+  {
+   "lang": "en",
+   "q": "rate this spot for me",
+   "want": "live_score",
+   "got": "faq_navigate"
+  },
+  {
+   "lang": "ja",
+   "q": "今日は釣れそうですか？",
+   "want": "live_score",
+   "got": "live_storm"
+  },
+  {
+   "lang": "zh",
+   "q": "今天适合钓鱼吗？",
+   "want": "live_score",
+   "got": "live_storm"
+  },
+  {
+   "lang": "vi",
+   "q": "Hôm nay câu cá có tốt không?",
+   "want": "live_score",
+   "got": "live_storm"
+  },
+  {
+   "lang": "id",
+   "q": "Hari ini bagus buat mancing?",
+   "want": "live_score",
+   "got": "live_wave"
+  },
+  {
+   "lang": "my",
+   "q": "ဒီနေ့ ငါးမျှားဖို့ ကောင်းလား",
+   "want": "live_score",
+   "got": "live_wave"
+  },
+  {
+   "lang": "km",
+   "q": "ថ្ងៃនេះល្អសម្រាប់ស្ទូចត្រីទេ?",
+   "want": "live_score",
+   "got": "faq_plan"
+  },
+  {
+   "lang": "ms",
+   "q": "Hari ini sesuai untuk memancing?",
+   "want": "live_score",
+   "got": "live_wave"
+  },
+  {
+   "lang": "fil",
+   "q": "Maganda bang mangisda ngayon?",
+   "want": "live_score",
+   "got": "live_wind"
+  },
+  {
+   "lang": "de",
+   "q": "Ist heute ein guter Angeltag?",
+   "want": "live_score",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fr",
+   "q": "Est-ce un bon jour pour pêcher ?",
+   "want": "live_score",
+   "got": "faq_savespot"
+  },
+  {
+   "lang": "nl",
+   "q": "Is het vandaag goed visweer?",
+   "want": "live_score",
+   "got": "live_storm"
+  },
+  {
+   "lang": "th",
+   "q": "ตะวันตกดินเวลาเท่าไหร่",
+   "want": "live_sun",
+   "got": "faq_plan"
+  },
+  {
+   "lang": "th",
+   "q": "แดดออกกี่โมงพรุ่งนี้",
+   "want": "live_sun",
+   "got": "live_tide"
+  },
+  {
+   "lang": "th",
+   "q": "ค่ำกี่โมงวันนี้",
+   "want": "live_sun",
+   "got": "live_current"
+  },
+  {
+   "lang": "en",
+   "q": "what time is dusk",
+   "want": "live_sun",
+   "got": "live_tide"
+  },
+  {
+   "lang": "en",
+   "q": "first light time",
+   "want": "live_sun",
+   "got": "live_tide"
+  },
+  {
+   "lang": "ja",
+   "q": "日の出は何時？",
+   "want": "live_sun",
+   "got": "live_storm"
+  },
+  {
+   "lang": "zh",
+   "q": "几点日落？",
+   "want": "live_sun",
+   "got": "live_storm"
+  },
+  {
+   "lang": "vi",
+   "q": "Mấy giờ mặt trời mọc?",
+   "want": "live_sun",
+   "got": "faq_plan"
+  },
+  {
+   "lang": "ko",
+   "q": "일출 시간이 언제예요?",
+   "want": "live_sun",
+   "got": "live_storm"
+  },
+  {
+   "lang": "es",
+   "q": "¿A qué hora sale el sol?",
+   "want": "live_sun",
+   "got": "live_storm"
+  },
+  {
+   "lang": "my",
+   "q": "နေထွက်ချိန် ဘယ်အချိန်လဲ",
+   "want": "live_sun",
+   "got": "live_wave"
+  },
+  {
+   "lang": "fil",
+   "q": "Anong oras lulubog ang araw?",
+   "want": "live_sun",
+   "got": "live_storm"
+  },
+  {
+   "lang": "pt",
+   "q": "Que horas o sol se põe?",
+   "want": "live_sun",
+   "got": "live_storm"
+  },
+  {
+   "lang": "de",
+   "q": "Wann geht die Sonne auf?",
+   "want": "live_sun",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fr",
+   "q": "À quelle heure se couche le soleil ?",
+   "want": "live_sun",
+   "got": "live_moon"
+  },
+  {
+   "lang": "it",
+   "q": "A che ora sorge il sole?",
+   "want": "live_sun",
+   "got": "live_storm"
+  },
+  {
+   "lang": "nl",
+   "q": "Hoe laat gaat de zon onder?",
+   "want": "live_sun",
+   "got": "faq_account"
+  },
+  {
+   "lang": "pl",
+   "q": "O której wschodzi słońce?",
+   "want": "live_sun",
+   "got": "live_storm"
+  },
+  {
+   "lang": "tr",
+   "q": "Güneş saat kaçta batıyor?",
+   "want": "live_sun",
+   "got": "live_storm"
+  },
+  {
+   "lang": "th",
+   "q": "น้ำกี่องศา",
+   "want": "live_seatemp",
+   "got": "live_tide"
+  },
+  {
+   "lang": "th",
+   "q": "ทะเลอุ่นไหมตอนนี้",
+   "want": "live_seatemp",
+   "got": "live_wave"
+  },
+  {
+   "lang": "en",
+   "q": "sea surface temp here",
+   "want": "live_seatemp",
+   "got": "faq_offline"
+  },
+  {
+   "lang": "ja",
+   "q": "海水温は何度ですか？",
+   "want": "live_seatemp",
+   "got": "live_storm"
+  },
+  {
+   "lang": "vi",
+   "q": "Nhiệt độ nước biển bao nhiêu?",
+   "want": "live_seatemp",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ko",
+   "q": "바닷물 온도가 몇 도예요?",
+   "want": "live_seatemp",
+   "got": "live_storm"
+  },
+  {
+   "lang": "my",
+   "q": "ပင်လယ်ရေ အပူချိန် ဘယ်လောက်လဲ",
+   "want": "live_seatemp",
+   "got": "faq_heatmap"
+  },
+  {
+   "lang": "km",
+   "q": "សីតុណ្ហភាពទឹកសមុទ្រប៉ុន្មាន?",
+   "want": "live_seatemp",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fr",
+   "q": "Quelle est la température de l'eau ?",
+   "want": "live_seatemp",
+   "got": "live_storm"
+  },
+  {
+   "lang": "tr",
+   "q": "Deniz suyu kaç derece?",
+   "want": "live_seatemp",
+   "got": "live_storm"
+  },
+  {
+   "lang": "th",
+   "q": "โย 2.5 กับ 3.0 ต่างกันยังไง",
+   "want": "faq_jig",
+   "got": "faq_account"
+  },
+  {
+   "lang": "ja",
+   "q": "エギは何号がいいですか？",
+   "want": "faq_jig",
+   "got": "live_storm"
+  },
+  {
+   "lang": "zh",
+   "q": "钓鱿鱼用几号木虾？",
+   "want": "faq_jig",
+   "got": "live_score"
+  },
+  {
+   "lang": "vi",
+   "q": "Câu mực dùng mồi giả cỡ nào?",
+   "want": "faq_jig",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ko",
+   "q": "오징어 에기 몇 호 써야 해요?",
+   "want": "faq_jig",
+   "got": "live_storm"
+  },
+  {
+   "lang": "my",
+   "q": "ပြည်ကြီးငါး မျှားဖို့ ဘယ်အရွယ် မျှားချိတ်သုံးရမလဲ",
+   "want": "faq_jig",
+   "got": "faq_navigate"
+  },
+  {
+   "lang": "km",
+   "q": "ស្ទូចមឹកប្រើនុយក្លែងលេខប៉ុន្មាន?",
+   "want": "faq_jig",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ms",
+   "q": "Saiz candat sotong apa yang sesuai?",
+   "want": "faq_jig",
+   "got": "live_storm"
+  },
+  {
+   "lang": "pt",
+   "q": "Que tamanho de zagaia para lula?",
+   "want": "faq_jig",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fr",
+   "q": "Quelle taille de turlutte pour le calamar ?",
+   "want": "faq_jig",
+   "got": "live_storm"
+  },
+  {
+   "lang": "it",
+   "q": "Che misura di totanara per i calamari?",
+   "want": "faq_jig",
+   "got": "live_storm"
+  },
+  {
+   "lang": "nl",
+   "q": "Welke maat inktvisjig moet ik gebruiken?",
+   "want": "faq_jig",
+   "got": "faq_safety"
+  },
+  {
+   "lang": "pl",
+   "q": "Jaki rozmiar przynęty na kałamarnice?",
+   "want": "faq_jig",
+   "got": "live_storm"
+  },
+  {
+   "lang": "tr",
+   "q": "Kalamar için hangi boy zoka kullanmalıyım?",
+   "want": "faq_jig",
+   "got": "live_storm"
+  },
+  {
+   "lang": "th",
+   "q": "กุ้งเป็นใช้ได้ไหม",
+   "want": "faq_bait",
+   "got": "faq_offline"
+  },
+  {
+   "lang": "en",
+   "q": "best lure for barracuda",
+   "want": "faq_bait",
+   "got": "faq_jig"
+  },
+  {
+   "lang": "ja",
+   "q": "何の餌を使えばいいですか？",
+   "want": "faq_bait",
+   "got": "live_storm"
+  },
+  {
+   "lang": "zh",
+   "q": "用什么鱼饵好？",
+   "want": "faq_bait",
+   "got": "live_score"
+  },
+  {
+   "lang": "vi",
+   "q": "Nên dùng mồi gì để câu?",
+   "want": "faq_bait",
+   "got": "live_storm"
+  },
+  {
+   "lang": "id",
+   "q": "Umpan apa yang bagus?",
+   "want": "faq_bait",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ko",
+   "q": "미끼는 뭘 써야 해요?",
+   "want": "faq_bait",
+   "got": "live_storm"
+  },
+  {
+   "lang": "es",
+   "q": "¿Qué cebo debo usar?",
+   "want": "faq_bait",
+   "got": "live_storm"
+  },
+  {
+   "lang": "my",
+   "q": "ဘာ အစာ သုံးရမလဲ",
+   "want": "faq_bait",
+   "got": "live_wave"
+  },
+  {
+   "lang": "km",
+   "q": "គួរប្រើនុយអ្វី?",
+   "want": "faq_bait",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ms",
+   "q": "Umpan apa yang terbaik?",
+   "want": "faq_bait",
+   "got": "faq_besttime"
+  },
+  {
+   "lang": "fil",
+   "q": "Anong pain ang dapat gamitin?",
+   "want": "faq_bait",
+   "got": "faq_plan"
+  },
+  {
+   "lang": "pt",
+   "q": "Qual isca devo usar?",
+   "want": "faq_bait",
+   "got": "live_storm"
+  },
+  {
+   "lang": "de",
+   "q": "Welchen Köder soll ich benutzen?",
+   "want": "faq_bait",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fr",
+   "q": "Quel appât dois-je utiliser ?",
+   "want": "faq_bait",
+   "got": "faq_offline"
+  },
+  {
+   "lang": "it",
+   "q": "Che esca devo usare?",
+   "want": "faq_bait",
+   "got": "live_storm"
+  },
+  {
+   "lang": "nl",
+   "q": "Welk aas moet ik gebruiken?",
+   "want": "faq_bait",
+   "got": "faq_safety"
+  },
+  {
+   "lang": "pl",
+   "q": "Jakiej przynęty użyć?",
+   "want": "faq_bait",
+   "got": "live_storm"
+  },
+  {
+   "lang": "tr",
+   "q": "Hangi yemi kullanmalıyım?",
+   "want": "faq_bait",
+   "got": "live_storm"
+  },
+  {
+   "lang": "th",
+   "q": "ปลาอินทรีย์ตัวโตแค่ไหน",
+   "want": "faq_species",
+   "got": "faq_besttime"
+  },
+  {
+   "lang": "th",
+   "q": "ปลาสากต่างจากปลาอินทรีย์ยังไง",
+   "want": "faq_species",
+   "got": "faq_besttime"
+  },
+  {
+   "lang": "en",
+   "q": "how big does a mackerel get",
+   "want": "faq_species",
+   "got": "faq_navigate"
+  },
+  {
+   "lang": "en",
+   "q": "scientific name of red snapper",
+   "want": "faq_species",
+   "got": "faq_heatmap"
+  },
+  {
+   "lang": "zh",
+   "q": "这是什么鱼？",
+   "want": "faq_species",
+   "got": "live_score"
+  },
+  {
+   "lang": "vi",
+   "q": "Đây là cá gì?",
+   "want": "faq_species",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ko",
+   "q": "이 물고기 이름이 뭐예요?",
+   "want": "faq_species",
+   "got": "live_storm"
+  },
+  {
+   "lang": "es",
+   "q": "¿Qué pez es este?",
+   "want": "faq_species",
+   "got": "live_storm"
+  },
+  {
+   "lang": "my",
+   "q": "ဒါ ဘာငါးလဲ",
+   "want": "faq_species",
+   "got": "live_wave"
+  },
+  {
+   "lang": "km",
+   "q": "នេះជាត្រីអ្វី?",
+   "want": "faq_species",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fil",
+   "q": "Anong isda ito?",
+   "want": "faq_species",
+   "got": "live_storm"
+  },
+  {
+   "lang": "pt",
+   "q": "Que peixe é este?",
+   "want": "faq_species",
+   "got": "live_storm"
+  },
+  {
+   "lang": "de",
+   "q": "Was ist das für ein Fisch?",
+   "want": "faq_species",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fr",
+   "q": "Quel est ce poisson ?",
+   "want": "faq_species",
+   "got": "live_storm"
+  },
+  {
+   "lang": "it",
+   "q": "Che pesce è questo?",
+   "want": "faq_species",
+   "got": "live_storm"
+  },
+  {
+   "lang": "pl",
+   "q": "Co to za ryba?",
+   "want": "faq_species",
+   "got": "live_storm"
+  },
+  {
+   "lang": "tr",
+   "q": "Bu hangi balık?",
+   "want": "faq_species",
+   "got": "live_score"
+  },
+  {
+   "lang": "th",
+   "q": "เช้าหรือเย็นปลากินดีกว่า",
+   "want": "faq_besttime",
+   "got": "faq_species"
+  },
+  {
+   "lang": "th",
+   "q": "ตกหมึกต้องออกกี่ทุ่ม",
+   "want": "faq_besttime",
+   "got": "faq_jig"
+  },
+  {
+   "lang": "th",
+   "q": "เดือนไหนหมึกชุม",
+   "want": "faq_besttime",
+   "got": "live_score"
+  },
+  {
+   "lang": "en",
+   "q": "morning or evening fishing",
+   "want": "faq_besttime",
+   "got": "live_score"
+  },
+  {
+   "lang": "en",
+   "q": "which season is best for squid",
+   "want": "faq_besttime",
+   "got": "faq_jig"
+  },
+  {
+   "lang": "en",
+   "q": "what hours are fish most active",
+   "want": "faq_besttime",
+   "got": "faq_species"
+  },
+  {
+   "lang": "ja",
+   "q": "釣りに一番いい時間は？",
+   "want": "faq_besttime",
+   "got": "live_score"
+  },
+  {
+   "lang": "ko",
+   "q": "낚시 가장 잘 되는 시간이 언제예요?",
+   "want": "faq_besttime",
+   "got": "live_score"
+  },
+  {
+   "lang": "es",
+   "q": "¿Cuál es la mejor hora para pescar?",
+   "want": "faq_besttime",
+   "got": "live_score"
+  },
+  {
+   "lang": "my",
+   "q": "ငါးမျှားဖို့ အကောင်းဆုံးအချိန် ဘယ်အချိန်လဲ",
+   "want": "faq_besttime",
+   "got": "faq_navigate"
+  },
+  {
+   "lang": "km",
+   "q": "ពេលណាល្អបំផុតសម្រាប់ស្ទូចត្រី?",
+   "want": "faq_besttime",
+   "got": "live_tide"
+  },
+  {
+   "lang": "fil",
+   "q": "Kailan ang pinakamagandang oras mangisda?",
+   "want": "faq_besttime",
+   "got": "live_storm"
+  },
+  {
+   "lang": "pt",
+   "q": "Qual o melhor horário para pescar?",
+   "want": "faq_besttime",
+   "got": "live_score"
+  },
+  {
+   "lang": "de",
+   "q": "Wann ist die beste Zeit zum Angeln?",
+   "want": "faq_besttime",
+   "got": "live_sun"
+  },
+  {
+   "lang": "fr",
+   "q": "Quelle est la meilleure heure pour pêcher ?",
+   "want": "faq_besttime",
+   "got": "live_score"
+  },
+  {
+   "lang": "it",
+   "q": "Qual è l'orario migliore per pescare?",
+   "want": "faq_besttime",
+   "got": "live_score"
+  },
+  {
+   "lang": "nl",
+   "q": "Wat is de beste tijd om te vissen?",
+   "want": "faq_besttime",
+   "got": "faq_species"
+  },
+  {
+   "lang": "pl",
+   "q": "Kiedy najlepiej łowić ryby?",
+   "want": "faq_besttime",
+   "got": "live_score"
+  },
+  {
+   "lang": "tr",
+   "q": "Balık tutmak için en iyi saat ne?",
+   "want": "faq_besttime",
+   "got": "live_score"
+  },
+  {
+   "lang": "th",
+   "q": "เปิดชั้นข้อมูลจุดปลาตรงไหน",
+   "want": "faq_heatmap",
+   "got": "faq_species"
+  },
+  {
+   "lang": "en",
+   "q": "how do I turn on the fish spot layer",
+   "want": "faq_heatmap",
+   "got": "faq_savespot"
+  },
+  {
+   "lang": "ja",
+   "q": "地図の色は何を意味しますか？",
+   "want": "faq_heatmap",
+   "got": "faq_savespot"
+  },
+  {
+   "lang": "vi",
+   "q": "Màu trên bản đồ có nghĩa là gì?",
+   "want": "faq_heatmap",
+   "got": "live_storm"
+  },
+  {
+   "lang": "id",
+   "q": "Warna di peta artinya apa?",
+   "want": "faq_heatmap",
+   "got": "faq_jig"
+  },
+  {
+   "lang": "ko",
+   "q": "지도 색깔은 무슨 뜻이에요?",
+   "want": "faq_heatmap",
+   "got": "faq_jig"
+  },
+  {
+   "lang": "es",
+   "q": "¿Qué significan los colores del mapa?",
+   "want": "faq_heatmap",
+   "got": "faq_savespot"
+  },
+  {
+   "lang": "km",
+   "q": "ពណ៌លើផែនទីមានន័យអ្វី?",
+   "want": "faq_heatmap",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ms",
+   "q": "Apa maksud warna pada peta?",
+   "want": "faq_heatmap",
+   "got": "faq_jig"
+  },
+  {
+   "lang": "fil",
+   "q": "Ano ang ibig sabihin ng kulay sa mapa?",
+   "want": "faq_heatmap",
+   "got": "faq_savespot"
+  },
+  {
+   "lang": "de",
+   "q": "Was bedeuten die Farben auf der Karte?",
+   "want": "faq_heatmap",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fr",
+   "q": "Que signifient les couleurs de la carte ?",
+   "want": "faq_heatmap",
+   "got": "live_storm"
+  },
+  {
+   "lang": "pl",
+   "q": "Co oznaczają kolory na mapie?",
+   "want": "faq_heatmap",
+   "got": "faq_savespot"
+  },
+  {
+   "lang": "tr",
+   "q": "Haritadaki renkler ne anlama geliyor?",
+   "want": "faq_heatmap",
+   "got": "faq_savespot"
+  },
+  {
+   "lang": "th",
+   "q": "พาไปพิกัดนี้หน่อย",
+   "want": "faq_navigate",
+   "got": "faq_species"
+  },
+  {
+   "lang": "th",
+   "q": "ต้องแล่นเรือไปทางไหน",
+   "want": "faq_navigate",
+   "got": "live_storm"
+  },
+  {
+   "lang": "en",
+   "q": "take me to these coordinates",
+   "want": "faq_navigate",
+   "got": "faq_species"
+  },
+  {
+   "lang": "en",
+   "q": "my location is not showing",
+   "want": "faq_navigate",
+   "got": "faq_savespot"
+  },
+  {
+   "lang": "ja",
+   "q": "ポイントまでのナビ方法は？",
+   "want": "faq_navigate",
+   "got": "live_storm"
+  },
+  {
+   "lang": "vi",
+   "q": "Làm sao dẫn đường tới điểm câu?",
+   "want": "faq_navigate",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ko",
+   "q": "포인트까지 길안내는 어떻게 해요?",
+   "want": "faq_navigate",
+   "got": "live_storm"
+  },
+  {
+   "lang": "es",
+   "q": "¿Cómo navego hasta el punto de pesca?",
+   "want": "faq_navigate",
+   "got": "live_score"
+  },
+  {
+   "lang": "my",
+   "q": "ငါးမျှားနေရာကို ဘယ်လို လမ်းညွှန်ရမလဲ",
+   "want": "faq_navigate",
+   "got": "faq_account"
+  },
+  {
+   "lang": "km",
+   "q": "តើធ្វើដូចម្តេចដើម្បីនាំផ្លូវទៅកន្លែងស្ទូច?",
+   "want": "faq_navigate",
+   "got": "live_storm"
+  },
+  {
+   "lang": "pt",
+   "q": "Como navegar até o ponto de pesca?",
+   "want": "faq_navigate",
+   "got": "live_score"
+  },
+  {
+   "lang": "fr",
+   "q": "Comment naviguer vers le coin de pêche ?",
+   "want": "faq_navigate",
+   "got": "live_score"
+  },
+  {
+   "lang": "it",
+   "q": "Come navigo fino al punto di pesca?",
+   "want": "faq_navigate",
+   "got": "live_score"
+  },
+  {
+   "lang": "pl",
+   "q": "Jak nawigować do łowiska?",
+   "want": "faq_navigate",
+   "got": "live_storm"
+  },
+  {
+   "lang": "tr",
+   "q": "Balık noktasına nasıl giderim?",
+   "want": "faq_navigate",
+   "got": "live_score"
+  },
+  {
+   "lang": "th",
+   "q": "อยากดูว่าเสาร์อาทิตย์นี้ไปได้ไหม",
+   "want": "faq_plan",
+   "got": "live_sun"
+  },
+  {
+   "lang": "th",
+   "q": "เลือกวันออกเรือที่ดีที่สุด",
+   "want": "faq_plan",
+   "got": "faq_jig"
+  },
+  {
+   "lang": "en",
+   "q": "pick the best day for my trip",
+   "want": "faq_plan",
+   "got": "faq_offline"
+  },
+  {
+   "lang": "ja",
+   "q": "釣行計画の立て方は？",
+   "want": "faq_plan",
+   "got": "live_storm"
+  },
+  {
+   "lang": "zh",
+   "q": "怎么规划出海行程？",
+   "want": "faq_plan",
+   "got": "live_storm"
+  },
+  {
+   "lang": "vi",
+   "q": "Lên kế hoạch chuyến câu thế nào?",
+   "want": "faq_plan",
+   "got": "live_storm"
+  },
+  {
+   "lang": "id",
+   "q": "Bagaimana merencanakan trip mancing?",
+   "want": "faq_plan",
+   "got": "faq_offline"
+  },
+  {
+   "lang": "ko",
+   "q": "낚시 일정은 어떻게 짜요?",
+   "want": "faq_plan",
+   "got": "live_score"
+  },
+  {
+   "lang": "es",
+   "q": "¿Cómo planifico una salida de pesca?",
+   "want": "faq_plan",
+   "got": "live_score"
+  },
+  {
+   "lang": "my",
+   "q": "ငါးမျှားခရီး ဘယ်လို စီစဉ်ရမလဲ",
+   "want": "faq_plan",
+   "got": "faq_offline"
+  },
+  {
+   "lang": "km",
+   "q": "រៀបចំផែនការដំណើរស្ទូចត្រីយ៉ាងដូចម្តេច?",
+   "want": "faq_plan",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ms",
+   "q": "Bagaimana merancang trip memancing?",
+   "want": "faq_plan",
+   "got": "faq_offline"
+  },
+  {
+   "lang": "pt",
+   "q": "Como planejo uma pescaria?",
+   "want": "faq_plan",
+   "got": "live_score"
+  },
+  {
+   "lang": "de",
+   "q": "Wie plane ich einen Angelausflug?",
+   "want": "faq_plan",
+   "got": "live_storm"
+  },
+  {
+   "lang": "it",
+   "q": "Come pianifico un'uscita di pesca?",
+   "want": "faq_plan",
+   "got": "faq_savespot"
+  },
+  {
+   "lang": "pl",
+   "q": "Jak zaplanować wyprawę na ryby?",
+   "want": "faq_plan",
+   "got": "live_score"
+  },
+  {
+   "lang": "tr",
+   "q": "Balık gezisini nasıl planlarım?",
+   "want": "faq_plan",
+   "got": "faq_heatmap"
+  },
+  {
+   "lang": "th",
+   "q": "อยากจำหมายนี้ไว้",
+   "want": "faq_savespot",
+   "got": "faq_heatmap"
+  },
+  {
+   "lang": "th",
+   "q": "แชร์จุดให้เพื่อนได้ไหม",
+   "want": "faq_savespot",
+   "got": "live_score"
+  },
+  {
+   "lang": "en",
+   "q": "mark this place as a favourite",
+   "want": "faq_savespot",
+   "got": "faq_navigate"
+  },
+  {
+   "lang": "ja",
+   "q": "ポイントを保存するには？",
+   "want": "faq_savespot",
+   "got": "faq_offline"
+  },
+  {
+   "lang": "zh",
+   "q": "怎么保存钓点？",
+   "want": "faq_savespot",
+   "got": "faq_offline"
+  },
+  {
+   "lang": "vi",
+   "q": "Lưu điểm câu như thế nào?",
+   "want": "faq_savespot",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ko",
+   "q": "포인트 저장은 어떻게 해요?",
+   "want": "faq_savespot",
+   "got": "live_storm"
+  },
+  {
+   "lang": "my",
+   "q": "ငါးမျှားနေရာကို ဘယ်လို သိမ်းရမလဲ",
+   "want": "faq_savespot",
+   "got": "faq_account"
+  },
+  {
+   "lang": "km",
+   "q": "រក្សាទុកកន្លែងស្ទូចយ៉ាងដូចម្តេច?",
+   "want": "faq_savespot",
+   "got": "live_storm"
+  },
+  {
+   "lang": "pt",
+   "q": "Como salvo um ponto de pesca?",
+   "want": "faq_savespot",
+   "got": "live_score"
+  },
+  {
+   "lang": "de",
+   "q": "Wie speichere ich einen Angelplatz?",
+   "want": "faq_savespot",
+   "got": "live_storm"
+  },
+  {
+   "lang": "nl",
+   "q": "Hoe sla ik een visstek op?",
+   "want": "faq_savespot",
+   "got": "faq_navigate"
+  },
+  {
+   "lang": "pl",
+   "q": "Jak zapisać łowisko?",
+   "want": "faq_savespot",
+   "got": "live_storm"
+  },
+  {
+   "lang": "tr",
+   "q": "Balık noktasını nasıl kaydederim?",
+   "want": "faq_savespot",
+   "got": "live_score"
+  },
+  {
+   "lang": "en",
+   "q": "switch the app to Thai",
+   "want": "faq_language",
+   "got": "faq_navigate"
+  },
+  {
+   "lang": "en",
+   "q": "why is the app in another language",
+   "want": "faq_language",
+   "got": "faq_offline"
+  },
+  {
+   "lang": "en",
+   "q": "is Korean available",
+   "want": "faq_language",
+   "got": "live_sun"
+  },
+  {
+   "lang": "zh",
+   "q": "怎么切换语言？",
+   "want": "faq_language",
+   "got": "live_storm"
+  },
+  {
+   "lang": "vi",
+   "q": "Đổi ngôn ngữ thế nào?",
+   "want": "faq_language",
+   "got": "live_storm"
+  },
+  {
+   "lang": "id",
+   "q": "Cara ganti bahasa?",
+   "want": "faq_language",
+   "got": "live_storm"
+  },
+  {
+   "lang": "es",
+   "q": "¿Cómo cambio el idioma?",
+   "want": "faq_language",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ms",
+   "q": "Bagaimana tukar bahasa?",
+   "want": "faq_language",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fil",
+   "q": "Paano palitan ang wika?",
+   "want": "faq_language",
+   "got": "faq_account"
+  },
+  {
+   "lang": "pt",
+   "q": "Como mudo o idioma?",
+   "want": "faq_language",
+   "got": "live_storm"
+  },
+  {
+   "lang": "de",
+   "q": "Wie ändere ich die Sprache?",
+   "want": "faq_language",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fr",
+   "q": "Comment changer la langue ?",
+   "want": "faq_language",
+   "got": "live_storm"
+  },
+  {
+   "lang": "it",
+   "q": "Come cambio la lingua?",
+   "want": "faq_language",
+   "got": "live_storm"
+  },
+  {
+   "lang": "nl",
+   "q": "Hoe verander ik de taal?",
+   "want": "faq_language",
+   "got": "faq_account"
+  },
+  {
+   "lang": "pl",
+   "q": "Jak zmienić język?",
+   "want": "faq_language",
+   "got": "live_storm"
+  },
+  {
+   "lang": "tr",
+   "q": "Dili nasıl değiştiririm?",
+   "want": "faq_language",
+   "got": "live_storm"
+  },
+  {
+   "lang": "th",
+   "q": "ขอคืนเงินได้ไหม",
+   "want": "faq_premium",
+   "got": "live_score"
+  },
+  {
+   "lang": "th",
+   "q": "จ่ายรายเดือนหรือรายปี",
+   "want": "faq_premium",
+   "got": "live_storm"
+  },
+  {
+   "lang": "en",
+   "q": "what do paid users get",
+   "want": "faq_premium",
+   "got": "live_sun"
+  },
+  {
+   "lang": "en",
+   "q": "can I get a refund",
+   "want": "faq_premium",
+   "got": "live_score"
+  },
+  {
+   "lang": "zh",
+   "q": "会员多少钱？",
+   "want": "faq_premium",
+   "got": "live_tide"
+  },
+  {
+   "lang": "my",
+   "q": "ပရီမီယံ ဈေးနှုန်း ဘယ်လောက်လဲ",
+   "want": "faq_premium",
+   "got": "live_wind"
+  },
+  {
+   "lang": "th",
+   "q": "ล็อกอินไม่ได้",
+   "want": "faq_account",
+   "got": "live_wind"
+  },
+  {
+   "lang": "en",
+   "q": "moving to a new phone",
+   "want": "faq_account",
+   "got": "faq_navigate"
+  },
+  {
+   "lang": "zh",
+   "q": "怎么登录账号？",
+   "want": "faq_account",
+   "got": "live_storm"
+  },
+  {
+   "lang": "vi",
+   "q": "Không đăng nhập được",
+   "want": "faq_account",
+   "got": "live_storm"
+  },
+  {
+   "lang": "id",
+   "q": "Tidak bisa masuk akun",
+   "want": "faq_account",
+   "got": "live_score"
+  },
+  {
+   "lang": "es",
+   "q": "No puedo iniciar sesión",
+   "want": "faq_account",
+   "got": "faq_offline"
+  },
+  {
+   "lang": "my",
+   "q": "အကောင့်ဝင်လို့ မရဘူး",
+   "want": "faq_account",
+   "got": "live_wave"
+  },
+  {
+   "lang": "pt",
+   "q": "Não consigo entrar na conta",
+   "want": "faq_account",
+   "got": "live_wave"
+  },
+  {
+   "lang": "de",
+   "q": "Ich kann mich nicht anmelden",
+   "want": "faq_account",
+   "got": "live_wave"
+  },
+  {
+   "lang": "fr",
+   "q": "Je n'arrive pas à me connecter",
+   "want": "faq_account",
+   "got": "faq_species"
+  },
+  {
+   "lang": "it",
+   "q": "Non riesco ad accedere",
+   "want": "faq_account",
+   "got": "live_wave"
+  },
+  {
+   "lang": "pl",
+   "q": "Nie mogę się zalogować",
+   "want": "faq_account",
+   "got": "live_wave"
+  },
+  {
+   "lang": "th",
+   "q": "สัญญาณมือถือหายกลางทะเลจะเป็นยังไง",
+   "want": "faq_offline",
+   "got": "faq_plan"
+  },
+  {
+   "lang": "th",
+   "q": "เก็บพยากรณ์ไว้ดูตอนไม่มีสัญญาณ",
+   "want": "faq_offline",
+   "got": "faq_plan"
+  },
+  {
+   "lang": "en",
+   "q": "what happens with no signal",
+   "want": "faq_offline",
+   "got": "faq_species"
+  },
+  {
+   "lang": "en",
+   "q": "can I see the map without data",
+   "want": "faq_offline",
+   "got": "faq_savespot"
+  },
+  {
+   "lang": "en",
+   "q": "how much data does it use",
+   "want": "faq_offline",
+   "got": "faq_navigate"
+  },
+  {
+   "lang": "zh",
+   "q": "没有网络能用吗？",
+   "want": "faq_offline",
+   "got": "live_storm"
+  },
+  {
+   "lang": "vi",
+   "q": "Không có mạng có dùng được không?",
+   "want": "faq_offline",
+   "got": "live_wave"
+  },
+  {
+   "lang": "km",
+   "q": "អាចប្រើដោយគ្មានអ៊ីនធឺណិតបានទេ?",
+   "want": "faq_offline",
+   "got": "live_storm"
+  },
+  {
+   "lang": "fr",
+   "q": "L'appli fonctionne-t-elle hors ligne ?",
+   "want": "faq_offline",
+   "got": "live_storm"
+  },
+  {
+   "lang": "th",
+   "q": "เรือเสียกลางทะเลทำยังไง",
+   "want": "faq_safety",
+   "got": "faq_plan"
+  },
+  {
+   "lang": "th",
+   "q": "คนตกน้ำต้องทำอะไร",
+   "want": "faq_safety",
+   "got": "live_tide"
+  },
+  {
+   "lang": "th",
+   "q": "เบอร์ศูนย์กู้ภัยทางทะเล",
+   "want": "faq_safety",
+   "got": "live_seatemp"
+  },
+  {
+   "lang": "en",
+   "q": "engine failure at sea what to do",
+   "want": "faq_safety",
+   "got": "live_seatemp"
+  },
+  {
+   "lang": "en",
+   "q": "man overboard procedure",
+   "want": "faq_safety",
+   "got": "live_wave"
+  },
+  {
+   "lang": "en",
+   "q": "who do I call for rescue",
+   "want": "faq_safety",
+   "got": "faq_savespot"
+  },
+  {
+   "lang": "zh",
+   "q": "海上遇险打什么电话？",
+   "want": "faq_safety",
+   "got": "live_storm"
+  },
+  {
+   "lang": "id",
+   "q": "Nomor darurat di laut?",
+   "want": "faq_safety",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ko",
+   "q": "바다에서 긴급 상황 때 어디로 연락해요?",
+   "want": "faq_safety",
+   "got": "faq_offline"
+  },
+  {
+   "lang": "my",
+   "q": "ပင်လယ်ပေါ်မှာ အရေးပေါ်ဖြစ်ရင် ဘယ်နံပါတ် ခေါ်ရမလဲ",
+   "want": "faq_safety",
+   "got": "faq_account"
+  },
+  {
+   "lang": "km",
+   "q": "បើមានអាសន្ននៅសមុទ្រហៅលេខអ្វី?",
+   "want": "faq_safety",
+   "got": "live_storm"
+  },
+  {
+   "lang": "ms",
+   "q": "Nombor kecemasan di laut?",
+   "want": "faq_safety",
+   "got": "live_storm"
+  },
+  {
+   "lang": "de",
+   "q": "Welche Notrufnummer gilt auf See?",
+   "want": "faq_safety",
+   "got": "live_storm"
+  },
+  {
+   "lang": "nl",
+   "q": "Welk nummer bel ik bij nood op zee?",
+   "want": "faq_safety",
+   "got": "faq_account"
+  },
+  {
+   "lang": "pl",
+   "q": "Jaki numer alarmowy na morzu?",
+   "want": "faq_safety",
+   "got": "live_storm"
+  }
+ ]
+}
