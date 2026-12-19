@@ -1,0 +1,23 @@
+name: build-demo
+on:
+  workflow_dispatch:
+    inputs:
+      dim: {description: 'PCA dims', default: '128'}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q model2vec huggingface_hub numpy scikit-learn
+      - run: python lab/build_demo.py data /tmp/demo ${{ github.event.inputs.dim || '128' }}
+      - name: Save
+        run: |
+          git config user.name lab-bot; git config user.email lab-bot@users.noreply.github.com
+          if git fetch --depth 1 origin results; then git checkout -f -B results origin/results; else git checkout -f --orphan results && git rm -rf -q . && git clean -fdq; fi
+          rm -rf demo-assets; mkdir -p demo-assets; cp /tmp/demo/* demo-assets/
+          git add -A demo-assets; git commit -m "demo assets ${GITHUB_SHA::7}" || exit 0
+          for i in 1 2 3; do git push origin results && break; git pull --rebase origin results; done
