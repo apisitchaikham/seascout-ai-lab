@@ -1,0 +1,49 @@
+name: speech-test
+on:
+  workflow_dispatch:
+    inputs:
+      match: {description: 'topic matcher', default: 'shimmer,e5small'}
+      sizes: {description: 'whisper sizes (JSON list)', default: '["tiny","base","small"]'}
+permissions: {contents: write}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q edge-tts soundfile numpy && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: python lab/make_speech.py data audio
+      - uses: actions/upload-artifact@v4
+        with: {name: audio, path: audio, retention-days: 3}
+  asr:
+    needs: tts
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix: {size: '${{ fromJSON(github.event.inputs.sizes) }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/download-artifact@v4
+        with: {name: audio, path: audio}
+      - run: pip install -q faster-whisper "model2vec[sparse]" huggingface_hub numpy scipy sentence-transformers
+      - run: python lab/speech_test.py audio data out ${{ matrix.size }} ${{ github.event.inputs.match }}
+      - uses: actions/upload-artifact@v4
+        with: {name: 'speech-${{ matrix.size }}', path: out, retention-days: 3}
+  save:
+    needs: asr
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'speech-*', path: /tmp/sp, merge-multiple: true}
+      - run: |
+          git config user.name lab-bot; git config user.email lab-bot@users.noreply.github.com
+          git fetch --depth 1 origin results && git checkout -B results origin/results || git checkout -B results
+          mkdir -p results; cp /tmp/sp/*.json results/ || true
+          git add results; git commit -m "speech test ${GITHUB_SHA::7}" || exit 0; git push origin results

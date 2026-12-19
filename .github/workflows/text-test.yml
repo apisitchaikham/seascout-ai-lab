@@ -5,7 +5,7 @@ on:
       models: {description: 'models', default: 'shimmer blink potion e5small'}
   push:
     branches: [main]
-    paths: ['lab/**', 'data/**', '.github/workflows/text-test.yml']
+    paths: ['lab/text_test.py']
 permissions: {contents: write}
 jobs:
   run:
@@ -21,5 +21,7 @@ jobs:
       - name: Save results to branch results
         run: |
           mkdir -p results; git config user.name lab-bot; git config user.email lab-bot@users.noreply.github.com
-          cp -r results /tmp/r; git checkout -B results; rm -rf results; cp -r /tmp/r results
-          git add results; git commit -m "text test ${GITHUB_SHA::7}" || exit 0; git push -f origin results
+          cp -r results /tmp/r; git stash -u -q || true
+          git fetch --depth 1 origin results && git checkout -B results origin/results || git checkout -B results
+          mkdir -p results; cp /tmp/r/* results/
+          git add results; git commit -m "text test ${GITHUB_SHA::7}" || exit 0; git push origin results
