@@ -1,0 +1,24 @@
+name: more-examples
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['lab/more_examples.py']
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q model2vec sentence-transformers huggingface_hub numpy scikit-learn
+      - run: python lab/more_examples.py data /tmp/out blink64 e5small
+      - name: Save
+        run: |
+          git config user.name lab-bot; git config user.email lab-bot@users.noreply.github.com
+          if git fetch --depth 1 origin results; then git checkout -f -B results origin/results; else git checkout -f --orphan results && git rm -rf -q . && git clean -fdq; fi
+          mkdir -p results; cp /tmp/out/*.json results/
+          git add results; git commit -m "more examples ${GITHUB_SHA::7}" || exit 0
+          for i in 1 2 3; do git push origin results && break; git pull --rebase origin results; done
