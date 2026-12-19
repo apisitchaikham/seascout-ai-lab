@@ -1,0 +1,186 @@
+{
+ "blink64": {
+  "A_thEN_paraphrase": [
+   54.54545454545454,
+   67.53246753246754
+  ],
+  "A_other_langs": [
+   86.63101604278076,
+   85.8288770053476
+  ],
+  "B_thEN_paraphrase": [
+   53.40909090909091,
+   71.21212121212122
+  ],
+  "B_other_langs": [
+   86.63101604278076,
+   83.42245989304813
+  ],
+  "C_per_lang": {
+   "de": {
+    "nearest": 95,
+    "classifier": 100
+   },
+   "es": {
+    "nearest": 100,
+    "classifier": 100
+   },
+   "fil": {
+    "nearest": 86,
+    "classifier": 100
+   },
+   "fr": {
+    "nearest": 91,
+    "classifier": 95
+   },
+   "id": {
+    "nearest": 100,
+    "classifier": 100
+   },
+   "it": {
+    "nearest": 95,
+    "classifier": 100
+   },
+   "ja": {
+    "nearest": 86,
+    "classifier": 95
+   },
+   "km": {
+    "nearest": 91,
+    "classifier": 91
+   },
+   "ko": {
+    "nearest": 77,
+    "classifier": 86
+   },
+   "ms": {
+    "nearest": 95,
+    "classifier": 95
+   },
+   "my": {
+    "nearest": 91,
+    "classifier": 95
+   },
+   "nl": {
+    "nearest": 95,
+    "classifier": 95
+   },
+   "pl": {
+    "nearest": 95,
+    "classifier": 95
+   },
+   "pt": {
+    "nearest": 95,
+    "classifier": 95
+   },
+   "tr": {
+    "nearest": 82,
+    "classifier": 91
+   },
+   "vi": {
+    "nearest": 100,
+    "classifier": 100
+   },
+   "zh": {
+    "nearest": 91,
+    "classifier": 100
+   }
+  },
+  "C_other_langs_mean": [
+   92.24598930481284,
+   96.25668449197863
+  ]
+ },
+ "e5small": {
+  "A_thEN_paraphrase": [
+   64.28571428571429,
+   79.22077922077922
+  ],
+  "A_other_langs": [
+   85.56149732620321,
+   89.57219251336899
+  ],
+  "B_thEN_paraphrase": [
+   61.553030303030305,
+   75.75757575757575
+  ],
+  "B_other_langs": [
+   85.56149732620321,
+   90.64171122994652
+  ],
+  "C_per_lang": {
+   "de": {
+    "nearest": 100,
+    "classifier": 100
+   },
+   "es": {
+    "nearest": 100,
+    "classifier": 100
+   },
+   "fil": {
+    "nearest": 95,
+    "classifier": 100
+   },
+   "fr": {
+    "nearest": 95,
+    "classifier": 100
+   },
+   "id": {
+    "nearest": 100,
+    "classifier": 95
+   },
+   "it": {
+    "nearest": 100,
+    "classifier": 100
+   },
+   "ja": {
+    "nearest": 95,
+    "classifier": 100
+   },
+   "km": {
+    "nearest": 91,
+    "classifier": 100
+   },
+   "ko": {
+    "nearest": 86,
+    "classifier": 86
+   },
+   "ms": {
+    "nearest": 95,
+    "classifier": 95
+   },
+   "my": {
+    "nearest": 86,
+    "classifier": 100
+   },
+   "nl": {
+    "nearest": 100,
+    "classifier": 100
+   },
+   "pl": {
+    "nearest": 91,
+    "classifier": 95
+   },
+   "pt": {
+    "nearest": 95,
+    "classifier": 100
+   },
+   "tr": {
+    "nearest": 91,
+    "classifier": 95
+   },
+   "vi": {
+    "nearest": 82,
+    "classifier": 95
+   },
+   "zh": {
+    "nearest": 95,
+    "classifier": 95
+   }
+  },
+  "C_other_langs_mean": [
+   94.11764705882354,
+   97.59358288770056
+  ]
+ }
+}
