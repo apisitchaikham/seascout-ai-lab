@@ -7,7 +7,25 @@ const fields={period:7,device:'',species:'ทุกชนิด',cut:65,users:10
 const elements=Object.fromEntries(Object.entries(fields).map(([k,value])=>[k,{value}]));
 const document={getElementById:id=>elements[id]??={children:Array(10).fill({offsetTop:0})}};
 vm.runInNewContext(js+`
-assert.equal(names.length,12);
+const sandbox=rewardLab(),[first,second,third]=sandbox.people;
+assert.equal(sandbox.redeem(' sea2027 ',first,0),'สำเร็จ');
+assert.equal(sandbox.redeem('SEA2027',first,0),'รับแล้ว');
+assert.equal(sandbox.redeem('SEA2027',second,0),'สำเร็จ');
+assert.equal(sandbox.redeem('SEA2027',third,0),'สิทธิ์เต็ม');
+assert.equal(sandbox.redeem('',third,0),'ไม่พบหรือไม่มีสิทธิ์');
+const promo=sandbox.create({title:'Promo',body:'hello',kind:'mail',target:'Free',country:'TH',start:100,end:200,unit:'days',limit:1,amount:3});
+assert.ok(!sandbox.inbox(first,99).includes(promo));
+assert.ok(sandbox.inbox(first,100).includes(promo));
+assert.ok(!sandbox.inbox(second,100).includes(promo));
+assert.ok(!sandbox.inbox(third,100).includes(promo));
+assert.equal(sandbox.claim(promo,first,200),'หมดอายุ');
+promo.enabled=false;
+assert.equal(sandbox.claim(promo,first,105),'ปิดแล้ว');
+promo.enabled=true;
+assert.equal(sandbox.claim(promo,first,105),'สำเร็จ');
+assert.equal(sandbox.claim(promo,first,106),'รับแล้ว');
+assert.equal(sandbox.ledger.length,3);
+assert.equal(names.length,14);
 prompts.forEach((q,i)=>assert.equal(classify(q),i));
 assert.equal(classify('ทำไมวันนี้คนไม่เติมเงิน'),0);
 assert.equal(classify('คุยอะไรดี'),-1);
@@ -38,4 +56,4 @@ for(const sp of ['ปลา','หมึก','ทุกชนิด'])for(const t
  assert.doesNotMatch(el('comparison').innerHTML,/NaN|undefined|Infinity/);
 }
 `,{assert,clearInterval,document});
-console.log('OK: 12 views, 6 filter combinations, session endpoints, quota, scenarios and catch metrics');
+console.log('OK: 14 views, 6 filter combinations, session endpoints, quota, scenarios and catch metrics');
