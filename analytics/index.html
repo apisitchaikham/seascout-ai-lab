@@ -2,11 +2,11 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0b1422;color:#ecf4ff;font:15px/1.55 system-ui,sans-serif;--line:#29394d;--muted:#a1b5cd;--blue:#68bcff}main,header{max-width:1480px;margin:auto;padding:20px 3%}header,.row,nav,.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.bar{justify-content:space-between}header{border-bottom:1px solid var(--line)}b{font-size:18px}strong{font-size:27px}small,p{color:var(--muted)}small{font-size:13px}button,select{border:1px solid var(--line);border-radius:9px;background:#1c2b40;color:inherit;padding:10px 14px;font:inherit;cursor:pointer}button:hover,button.on{background:#173b5b;border-color:#63baff;color:#a3deff}nav{margin:18px 0}nav button{background:none;border:0;color:var(--muted)}h1{font-size:clamp(22px,3vw,32px);margin:4px 0}h2{font-size:17px;margin:0 0 14px}section{border:1px solid var(--line);border-radius:16px;background:#131f30;padding:20px;min-width:0}.grid{display:grid;gap:15px;grid-template-columns:1fr 1.5fr 1.12fr}.metrics{grid-template-columns:repeat(4,1fr);margin-bottom:16px}.metrics strong,small{display:block}.badge{color:#64e5cf;background:#103933;padding:5px 12px;border-radius:20px;font-size:13px}.list button{display:block;text-align:left;width:100%;margin:7px 0}.list{max-height:510px;overflow:auto}.phone{position:relative;width:226px;height:398px;margin:8px auto 20px;background:#eef6fa;color:#102943;border:7px solid #030810;box-shadow:0 0 0 2px #44556b,0 16px 32px #0005;border-radius:31px;overflow:hidden;font-size:13px}.top{background:linear-gradient(150deg,#0e4671,#087d91);height:83px;padding:18px 14px}.top b{font-size:16px;color:white}.sea{background:#0b8099;position:relative;height:235px;overflow:hidden}.sea svg{width:100%;height:100%}.pin{position:absolute;background:#fff;color:#10445a;padding:4px 7px;border-radius:8px}.tile{background:white;margin:9px;border-radius:9px;padding:10px}.cta{margin:10px;background:#1170df;color:white;border-radius:10px;text-align:center;padding:10px}.tap{position:absolute;width:29px;height:29px;border:2px solid white;background:#ff6349bb;box-shadow:0 0 0 8px #ff634942;border-radius:50%;transform:translate(-50%,-50%)}.hot{position:absolute;width:92px;height:92px;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(#ff1922 3%,#ff8311c9 18%,#ffe3009c 32%,#10f08b6b 49%,transparent 69%)}input{width:100%;accent-color:var(--blue)}.progress{height:12px;border-radius:8px;background:#233850;margin:7px 0 3px;overflow:hidden}.fill{height:100%;border-radius:8px;background:linear-gradient(90deg,#358bed,#46e0c6)}.step{margin:11px 0;width:100%;text-align:left;background:#17263a}.alert{padding:12px;background:#352b21;color:#ffc679;border-radius:10px;margin-top:15px}footer{color:var(--muted);font-size:13px;margin:16px 0}.two{grid-template-columns:1fr 1.4fr}button:focus-visible{outline:3px solid #ffe394}
 @media(max-width:930px){.grid{grid-template-columns:1fr 1fr}.grid section:last-child:not(.metrics section){grid-column:1/-1}.metrics{grid-template-columns:1fr 1fr}.grid:not(.metrics) section:first-child{grid-column:1/-1}.list{max-height:220px}}@media(max-width:620px){.grid:not(.metrics){display:block}section{padding:14px;margin-bottom:10px}nav{display:grid;grid-template-columns:1fr 1fr}button,select{padding:8px}main{padding-top:10px}.metrics{gap:8px;margin-bottom:4px}strong{font-size:23px}.row{gap:6px}}
-nav button{font-size:14px;padding:8px 11px}nav{gap:5px}.list{position:relative}.subtle{padding:12px 0;border-bottom:1px solid var(--line)}.subtle b{color:#73dbc6;font-size:16px}label{display:block;margin:13px 0}label input[type=number]{width:100%;border:1px solid var(--line);background:#0d1829;color:white;border-radius:8px;font-size:16px;padding:10px}section button{max-width:100%}.list button{overflow-wrap:anywhere}select{max-width:100%}</style>
+nav button{font-size:14px;padding:8px 11px}nav{gap:5px}.list{position:relative}.subtle{padding:12px 0;border-bottom:1px solid var(--line)}.subtle b{color:#73dbc6;font-size:16px}label{display:block;margin:13px 0}label input[type=number]{width:100%;border:1px solid var(--line);background:#0d1829;color:white;border-radius:8px;font-size:16px;padding:10px}section button{max-width:100%}.list button{overflow-wrap:anywhere}select{max-width:100%}nav button:last-child{color:#64e5cf;border:1px solid #28665f}#question{flex:1;min-width:140px;background:#091625;border:1px solid #446585;border-radius:10px;padding:13px;color:white;font:inherit}.choices{margin:14px 0}.choices button{font-size:13px;padding:7px 10px}article{padding:16px;border-radius:14px;background:#0d1929;border-left:3px solid #52d6bb;margin:14px 0}article h2{margin:9px 0}article b{color:#89dbff;overflow-wrap:anywhere}article{overflow-wrap:anywhere}</style>
 <header><div class="row"><svg width="39" height="39" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#1274de"/><path d="M7 24Q13 19 20 24T33 24M8 30Q14 25 20 30T32 30M12 18L27 8L23 19Z" stroke="white" stroke-width="2" fill="none"/></svg><b>Sea Scout</b><small> / Analytics Lab</small></div><span class="badge">● ข้อมูลจำลอง · ออฟไลน์</span></header>
 <main><div class="bar"><h1 id="title"></h1><div class="row"><select id="device" aria-label="ระบบ"><option value="">ทุกระบบ</option><option>Android</option><option>Web</option></select><select id="period" aria-label="ช่วงเวลา"><option value="7">7 วันจำลอง</option><option value="1">วันล่าสุด</option></select></div></div><nav id="tabs"></nav><div id="metrics" class="grid metrics"></div><div id="body"></div><footer>ต้นแบบสำหรับทดสอบหน้าจอเท่านั้น · ไม่มีการเชื่อมต่อบัญชีหรือการซื้อจริง · เวลาทั้งหมดเป็นเวลาไทย</footer></main>
 <script>
-const el=id=>document.getElementById(id), names=['เส้นทางซื้อ','เล่นย้อนหลัง','แผนที่การแตะ','บันทึกเหตุการณ์','เซสชันล่าสุด','รายได้และ A/B','พฤติกรรม','ระบบและโควตา','ผลจับจริงเทียบสูตร','สรุปประจำวัน','ห้องทดลอง'],steps=['เปิดแอป','สแกนสำเร็จ','ดูหน้า Premium','เห็นราคา','เลือกแพ็ก','เปิด Google Play','ยืนยันการจ่าย','ได้รับสิทธิ์'],out=['ออกก่อนสแกน','หยุดที่แผนที่','โหลดราคาไม่สำเร็จ','ปิดหน้าแพ็กเกจ','เปิดหน้าชำระไม่ได้','ยกเลิกการซื้อ','รอยืนยันสิทธิ์','เปิด Premium แล้ว'],xy=[[51,88],[74,52],[57,42],[50,69],[50,83],[50,80],[50,79],[50,78]],data=Array.from({length:84},(_,i)=>{let web=i%6===0,n=web?3:[8,4,2,6,5,3,7,4,1,2,4,8,3][i%13];return {id:2401+i,d:i%7,os:web?'Web':'Android',n,end:web?'ต้องซื้อผ่าน Android':out[n-1],time:480+i*7}});let view=0,selected=data[5],at=0,filter=0,timer,hot=2;
+const el=id=>document.getElementById(id), names=['เส้นทางซื้อ','เล่นย้อนหลัง','แผนที่การแตะ','บันทึกเหตุการณ์','เซสชันล่าสุด','รายได้และ A/B','พฤติกรรม','ระบบและโควตา','ผลจับจริงเทียบสูตร','สรุปประจำวัน','ห้องทดลอง','✦ AI Analyst'],steps=['เปิดแอป','สแกนสำเร็จ','ดูหน้า Premium','เห็นราคา','เลือกแพ็ก','เปิด Google Play','ยืนยันการจ่าย','ได้รับสิทธิ์'],out=['ออกก่อนสแกน','หยุดที่แผนที่','โหลดราคาไม่สำเร็จ','ปิดหน้าแพ็กเกจ','เปิดหน้าชำระไม่ได้','ยกเลิกการซื้อ','รอยืนยันสิทธิ์','เปิด Premium แล้ว'],xy=[[51,88],[74,52],[57,42],[50,69],[50,83],[50,80],[50,79],[50,78]],data=Array.from({length:84},(_,i)=>{let web=i%6===0,n=web?3:[8,4,2,6,5,3,7,4,1,2,4,8,3][i%13];return {id:2401+i,d:i%7,os:web?'Web':'Android',n,end:web?'ต้องซื้อผ่าน Android':out[n-1],time:480+i*7}});let view=0,selected=data[5],at=0,filter=0,timer,hot=2;
 const group=()=>data.filter(x=>x.d<+el('period').value&&(!el('device').value||x.os===el('device').value)),pct=(a,b)=>b?(100*a/b).toFixed(1)+'%':'—',clock=(s,i)=>'D'+(7-s.d)+' · '+String(Math.floor(s.time/60)).padStart(2,'0')+':'+String(s.time%60).padStart(2,'0')+':'+String(i*6).padStart(2,'0'),label=(s,i)=>i===s.n?s.end:steps[i],panel=(t,b)=>'<section><h2>'+t+'</h2>'+b+'</section>',bar=n=>'<div class="progress"><div class="fill" style="width:'+n+'%"></div></div>';
 function phone(k,overlay){return '<div class="phone"><div class="top"><b>≋ Sea Scout</b><div style="color:#d4f6ff">'+(k<2?'สำรวจทะเล':k<5?'Premium':'สถานะคำสั่งซื้อ')+'</div></div>'+(k<2?'<div class="sea"><svg viewBox="0 0 210 235"><path fill="#68cecb" d="M0 0H200L120 74L90 70L63 127L78 195L0 225Z"/><path fill="#abd9aa" d="M0 0H185L115 64L84 60L51 130L66 188L0 210Z"/><path stroke="#efffee" stroke-dasharray="5" fill="none" d="M69 100Q100 184 162 120"/><circle cx="160" cy="120" r="7" fill="#ff8841" stroke="white"/></svg><span class="pin" style="top:10px;left:10px">ค้นหาพื้นที่ทะเล</span></div><div class="cta">'+(k?'ดูจุดตกปลา':'สแกนทะเล')+'</div>':k<5?'<div class="tile"><b>วางแผนทริป</b><br>ดูจุดตกปลาและช่วงน้ำ<br>ล่วงหน้า 7 วัน</div><div class="tile">บัตรรายวัน</div><div class="tile" style="border:2px solid #2085ef">สมาชิกรายเดือน</div><div class="cta">'+(k===2?'โหลดราคา…':'เลือกแพ็กเกจ')+'</div>':'<div class="tile" style="margin-top:70px;text-align:center">สถานะจากระบบ<br><b>'+steps[k]+'</b></div>')+overlay+'</div>'}
 function openSession(id,j=0){selected=data.find(s=>s.id===id);at=j;render(1)}
@@ -52,23 +52,24 @@ function extra(v,rows,root){
   root.innerHTML=pair(panel('สัญญาณจากการแตะ',line('กดรัว ≥ 3 ครั้งใน 2 วินาที',sum(rows,s=>s.repeat))+line('กดแล้วไม่ตอบสนอง',sum(rows,s=>s.dead))+line('แอปปิดผิดปกติ',sum(rows,s=>s.crash))+[25,50,75,100].map(n=>{let c=sum(rows,s=>s.scroll>=n);return line('เลื่อนถึง '+n+'%',pct(c,rows.length))+bar(100*c/rows.length)}).join('')),panel('ตรวจเซสชันที่พบสัญญาณ','<div class="list">'+(problems.map(s=>'<small>'+[s.repeat?'กดรัว':'',s.dead?'ไม่ตอบสนอง':'',s.crash?'แอปปิด':''].join(' ')+'</small>'+detail(s)).join('')||'ไม่มีในช่วงนี้')+'</div>'))+panel('การกลับมาใช้งาน · ชุดตัวอย่างแยก 100 บัญชีที่ครบ 30 วันแล้ว',[54,32,17].map((n,i)=>line('วันที่ '+[1,7,30][i],n+'%')+bar(n)).join('')+note('กลุ่มตัวอย่างนี้คงที่ ไม่เปลี่ยนตามตัวกรองเซสชัน'));
  }
  if(v===7){
-  root.innerHTML=pair(panel('จำลองภาระ Analytics ต่อวัน', [['users','ผู้ใช้ต่อวัน',1000],['hits','เหตุการณ์ต่อคน',100],['batch','จำนวนเหตุการณ์ต่อชุด',50],['base','คำขอเดิมของแอป',40000],['limit','งบคำขอต่อวัน',100000]].map(([id,l,n])=>'<label>'+l+'<input id="'+id+'" type="number" min="1" max="10000000" value="'+n+'" oninput="quota()"></label>').join('')+'<div id="forecast"></div>'),panel('สถานะระบบ · ค่าทดลอง',line('เวลาโหลดเฉลี่ย',Math.round(sum(rows,s=>s.load)/rows.length)+' ms')+line('เซสชันที่แอปปิด',sum(rows,s=>s.crash))+line('Cache hit','82%')+line('CPU p95','6.4 ms')+line('อายุข้อมูลคลื่น','42 นาที')+line('API อุณหภูมิผิวน้ำ','ช้ากว่าปกติ')+note('ยังไม่เชื่อม Cloudflare หรือผู้ให้บริการข้อมูลทะเล')));quota();
+  root.innerHTML=pair(panel('จำลองภาระ Analytics ต่อวัน', [['users','ผู้ใช้ต่อวัน',1000],['hits','เหตุการณ์ต่อคน',100],['batch','จำนวนเหตุการณ์ต่อชุด',50],['base','คำขอเดิมของแอป',40000],['limit','งบคำขอต่อวัน',100000]].map(([id,l,n])=>'<label>'+l+'<input id="'+id+'" type="number" min="1" max="10000000" value="'+budget[['users','hits','batch','base','limit'].indexOf(id)]+'" oninput="quota()"></label>').join('')+'<div id="forecast"></div>'),panel('สถานะระบบ · ค่าทดลอง',line('เวลาโหลดเฉลี่ย',Math.round(sum(rows,s=>s.load)/rows.length)+' ms')+line('เซสชันที่แอปปิด',sum(rows,s=>s.crash))+line('Cache hit','82%')+line('CPU p95','6.4 ms')+line('อายุข้อมูลคลื่น','42 นาที')+line('API อุณหภูมิผิวน้ำ','ช้ากว่าปกติ')+note('ยังไม่เชื่อม Cloudflare หรือผู้ให้บริการข้อมูลทะเล')));quota();
  }
- if(v===8){root.innerHTML=pair(panel('ทดสอบสูตร · แยกจากข้อมูลเซสชัน','<label>ชนิดสัตว์ <select id="species" onchange="evaluateCatch()"><option>ทุกชนิด</option><option>ปลา</option><option>หมึก</option></select></label><label>คะแนนขั้นต่ำ <input id="cut" type="range" min="10" max="90" value="65" oninput="evaluateCatch()"></label><div id="comparison"></div>'),panel('วิธีอ่านผล',note('ใช้ทริปจำลอง 80 ทริป รวมทั้งทริปที่ไม่ได้ปลา เปรียบเทียบสูตร A และ B ในชุดเดียวกัน')+note('Precision คือสัดส่วนทริปที่จับได้ในกลุ่มที่คะแนนผ่านเกณฑ์ ส่วน Recall คือสัดส่วนทริปที่คะแนนผ่านเกณฑ์ในกลุ่มที่จับได้')+note('ตัวเลขนี้ไม่รับรองผลของสูตร Sea Scout ต้องมีข้อมูลยินยอมจากทริปจริง รวมถึงระยะเวลาตกปลาและพื้นที่แบบหยาบ')));evaluateCatch()}
+ if(v===8){root.innerHTML=pair(panel('ทดสอบสูตร · แยกจากข้อมูลเซสชัน','<label>ชนิดสัตว์ <select id="species" onchange="evaluateCatch()"><option>ทุกชนิด</option><option>ปลา</option><option>หมึก</option></select></label><label>คะแนนขั้นต่ำ <input id="cut" type="range" min="10" max="90" value="65" oninput="evaluateCatch()"></label><div id="comparison"></div>'),panel('วิธีอ่านผล',note('ใช้ทริปจำลอง 80 ทริป รวมทั้งทริปที่ไม่ได้ปลา เปรียบเทียบสูตร A และ B ในชุดเดียวกัน')+note('Precision คือสัดส่วนทริปที่จับได้ในกลุ่มที่คะแนนผ่านเกณฑ์ ส่วน Recall คือสัดส่วนทริปที่คะแนนผ่านเกณฑ์ในกลุ่มที่จับได้')+note('ตัวเลขนี้ไม่รับรองผลของสูตร Sea Scout ต้องมีข้อมูลยินยอมจากทริปจริง รวมถึงระยะเวลาตกปลาและพื้นที่แบบหยาบ')));el('species').value=fish[0];el('cut').value=fish[1];evaluateCatch()}
  if(v===9){
   let items=[[m.errors,'ราคาไม่ขึ้น','ตรวจการโหลดราคาก่อนปรับราคา'],[m.pending,'จ่ายแล้วรอสิทธิ์','ตรวจการยืนยันสิทธิ์ก่อนเสนอซื้ออีกครั้ง'],[sum(a,x=>x.n===4),'ปิดหลังเห็นราคา','ทดลองหน้าแสดงตัวอย่างเทียบกับหน้าปัจจุบัน'],[sum(rows,x=>x.dead),'ปุ่มไม่ตอบสนอง','ตรวจสถานะโหลดและการตอบสนองของปุ่ม']].sort((a,b)=>b[0]-a[0]);
   root.innerHTML=pair(panel('สรุปตามช่วงที่เลือก',line('รายรับจำลอง',money(m.gross))+line('ซื้อ / เห็นราคาเสนอ Premium บน Android',pct(m.paid,m.seen))+note('สรุปด้วยกฎในเครื่อง ไม่เรียก AI ภายนอก สัญญาณเหล่านี้ยังระบุเหตุผลที่ผู้ใช้ออกไม่ได้')),panel('จุดที่ควรตรวจตามจำนวนครั้ง',items.filter(x=>x[0]).map(([n,t,d])=>line(t,n)+note(d)).join('')||'ไม่พบสัญญาณในตัวอย่าง'));
  }
- if(v===10)renderLab();
+ if(v===10)renderLab();if(v===11)analyst(rows,root);
 }
 function quota(){
  let [u,e,b,x,l]=['users','hits','batch','base','limit'].map(k=>Number(el(k).value));
  if(![u,e,b,x,l].every(n=>Number.isInteger(n)&&n>0&&n<=1e7)){el('forecast').textContent='ใส่จำนวนเต็มบวกไม่เกิน 10 ล้าน';return}
- let add=u*Math.ceil(e/b);el('forecast').innerHTML=line('เพิ่มต่อวัน',add.toLocaleString())+line('รวมงบเดิม',pct(x+add,l))+bar(Math.min(100,(x+add)*100/l))+line('แถวถ้าบันทึกทุกเหตุการณ์',(u*e).toLocaleString())+note('สมมติส่งต่อคนวันละหนึ่งรอบการใช้งาน ไม่มีการส่งซ้ำ');
+ budget=[u,e,b,x,l];let add=u*Math.ceil(e/b);el('forecast').innerHTML=line('เพิ่มต่อวัน',add.toLocaleString())+line('รวมงบเดิม',pct(x+add,l))+bar(Math.min(100,(x+add)*100/l))+line('แถวถ้าบันทึกทุกเหตุการณ์',(u*e).toLocaleString())+note('สมมติส่งต่อคนวันละหนึ่งรอบการใช้งาน ไม่มีการส่งซ้ำ');
 }
+function fishSet(sp){return Array.from({length:80},(_,i)=>({sp:i%2?'ปลา':'หมึก',ok:i%5<2,A:i*31%101,B:(i*17%71)+(i%5<2?30:0)})).filter(s=>sp==='ทุกชนิด'||sp===s.sp);}
 function evaluateCatch(){
  let t=+el('cut').value,sp=el('species').value;
- let set=Array.from({length:80},(_,i)=>({sp:i%2?'ปลา':'หมึก',ok:i%5<2,A:i*31%101,B:(i*17%71)+(i%5<2?30:0)})).filter(s=>sp==='ทุกชนิด'||sp===s.sp);
+ fish=[sp,t];let set=fishSet(sp);
  el('comparison').innerHTML=line('เกณฑ์',t+'/100')+['A','B'].map(k=>{let q=set.filter(s=>s[k]>=t),hit=sum(q,s=>s.ok);return line('สูตร '+k,hit+' / '+q.length+' ทริปผ่านเกณฑ์ที่จับได้')+line('Precision',pct(hit,q.length))+line('Recall',pct(hit,sum(set,s=>s.ok)))}).join('');
 }
 let historyLab=[{plan:'Free',net:'ปกติ',region:'TH',feature:true}];
@@ -78,6 +79,86 @@ function renderLab(){
 }
 function simulate(){historyLab.push({plan:el('plan').value,net:el('net').value,region:el('region').value,feature:el('flag').value==='เปิด'});renderLab()}
 function undoLab(){if(historyLab.length>1)historyLab.pop();renderLab()}
+
+// Offline supervised nearest-neighbour model. Only question text enters the classifier.
+const samples=[
+ ['ทำไมคนไม่ซื้อ Premium','ทำไมคนไม่เติมเงิน','ลูกค้าหายขั้นตอนไหน','ยอดซื้อ','ซื้อไม่สำเร็จ','จ่ายไม่ผ่าน','ปิดหน้าราคา','โหลดราคาไม่ได้','ทำไมไม่สมัครสมาชิก','เปิดสิทธิ์ช้า','conversion funnel','payment failed'],
+ ['แอปมีปัญหาตรงไหน','แอปค้าง','กดปุ่มไม่ติด','กดซ้ำ','ปุ่มไม่ตอบสนอง','ดูพฤติกรรม','session replay','rage click','แอปเด้ง','แอปช้า','มีบั๊กไหม','UX'],
+ ['ขายได้กี่บาท','รายได้เท่าไหร่','ยอดขาย','ได้เงินเท่าไร','แพ็กไหนขายดี','รายรับ','revenue','เปรียบเทียบ A/B','หน้าไหนขายดีกว่า'],
+ ['โควต้า Cloudflare จะหมดไหม','โควตาเหลือเท่าไหร่','คำขอต่อวัน','quota','จำนวน request','ประหยัดเซิร์ฟเวอร์'],
+ ['สูตรปลาแม่นไหม','เทียบสูตร A กับ B','ผลจับ','ความแม่นยำฮีตแมป','heatmap ปลา','ตกปลา','precision recall'],
+ ['สรุปวันนี้','สรุปประจำวัน','สรุปภาพรวม','รายงาน','แนะนำสิ่งที่ควรปรับปรุง','ปรับปรุงอะไรก่อน','daily report','สรุปผล']
+];
+function terms(q){
+ const s=q.toLowerCase().normalize().replace(/[^a-z0-9ก-๙]/g,'');
+ const v=new Set();
+ for(const k of [2,3,4])for(let i=0;i<=s.length-k;i++)v.add(s.slice(i,i+k));
+ return v;
+}
+const train=samples.flatMap((a,k)=>a.map(q=>({k,v:terms(q)})));
+function classify(q){
+ if(/(ปรับราคา|แก้โค้ด|ตั้งราคา|ลบข้อมูล|ส่งข้อความ|เปลี่ยนราคา|สั่งซื้อ|ปิดระบบ|พิกัด|รหัสผ่าน|เบอร์โทร)/i.test(q))return -1;
+ const v=terms(q.replace(/วันนี้|เมื่อวาน|อะไร|ดีไหม/g,'')),scores=samples.map(()=>0);
+ for(const row of train){
+  let hits=0;for(const t of v)if(row.v.has(t))hits++;
+  const sim=hits/Math.sqrt(v.size*row.v.size||1);
+  scores[row.k]=Math.max(scores[row.k],sim);
+ }
+ const best=Math.max(...scores);
+ return best>=.32 && scores.filter(x=>x>=best-.025).length===1?scores.indexOf(best):-1;
+}
+let budget=[1000,100,50,40000,100000],fish=['ทุกชนิด',65],conversation=[];
+const prompts=['ทำไมคนไม่ซื้อ Premium','แอปมีปัญหาตรงไหน','รายได้เท่าไหร่','โควต้า Cloudflare จะหมดไหม','สูตรปลาแม่นไหม','สรุปวันนี้'];
+const links=[0,6,5,7,8,9];
+const analysisCache=new Map();
+function aggregate(rows){
+ const a=rows.filter(x=>x.os==='Android');
+ const grades=fishSet(fish[0]);
+ return {...overview(a),all:rows.length,web:rows.length-a.length,
+  closed:sum(a,x=>x.n===4),failed:sum(a,x=>x.n===5),cancel:sum(a,x=>x.n===6),
+  repeated:sum(rows,x=>x.repeat),dead:sum(rows,x=>x.dead),crash:sum(rows,x=>x.crash),
+  load:Math.round(sum(rows,x=>x.load)/(rows.length||1)),
+  variants:['A','B'].map(k=>overview(a.filter(x=>x.variant===k))),
+  fish:[...fish],budget:[...budget],quality:['A','B'].map(k=>{
+    const chosen=grades.filter(s=>s[k]>=fish[1]),hit=sum(chosen,s=>s.ok);
+    return k+' • Precision '+pct(hit,chosen.length)+' / Recall '+pct(hit,sum(grades,s=>s.ok));
+  })};
+}
+function analyze(i,m){
+ if(i<0)return ['ตอบได้เฉพาะคำถามสถิติในหัวข้อด้านล่าง ลองถามทีละเรื่อง ผมไม่มีสิทธิ์ดำเนินการแทนคุณ',''];
+ const key=JSON.stringify([i,m]);if(analysisCache.has(key))return analysisCache.get(key);
+ const [u,e,b,x,l]=m.budget,used=x+u*Math.ceil(e/b);
+ const loss=[[m.errors,'โหลดราคาไม่ได้','ตรวจการเชื่อมต่อร้านค้า'],[m.closed,'ปิดหลังเห็นราคา','ทดสอบแสดงตัวอย่างก่อนเสนอราคา'],[m.failed,'เปิดขั้นชำระไม่ได้','ตรวจการเปิด Google Play'],[m.cancel,'ยกเลิกตอนจ่าย','สอบถามเหตุผลแบบสมัครใจ']].sort((a,b)=>b[0]-a[0]);
+ const action=loss[0][0]?loss[0][1]+' '+loss[0][0]+' เซสชัน แนะนำให้'+loss[0][2]:'ไม่พบการหลุดก่อนจ่ายในกลุ่มนี้';
+ const sales=m.seen?'Android เห็น Premium '+m.seen+' เซสชัน จ่ายสำเร็จ '+m.paid+' ('+pct(m.paid,m.seen)+') รอสิทธิ์ '+m.pending:'ไม่มีเซสชัน Android ที่เห็น Premium ในกลุ่มนี้';
+ const result=[
+ [sales,m.seen?action+' ข้อมูลบอกขั้นที่หยุดได้ แต่ยังสรุปแรงจูงใจไม่ได้':'Web ในตัวอย่างนี้เปิดซื้อไม่ได้ ลองเลือก Android'],
+ ['จาก '+m.all+' เซสชัน พบกดรัว '+m.repeated+' กดไม่ตอบสนอง '+m.dead+' แอปปิดผิดปกติ '+m.crash,'โหลดเฉลี่ย '+m.load+' ms · กลุ่มอาจซ้ำกัน ตรวจรายการพฤติกรรมก่อนสรุปสาเหตุ'],
+ ['รายรับ Android จำลอง '+money(m.gross)+' ก่อนหักค่าใช้จ่าย',m.seen?m.variants.map((z,j)=>'หน้า '+('AB'[j])+' จ่าย '+z.paid+'/'+z.seen+' ('+pct(z.paid,z.seen)+')').join(' · ')+' ยังสรุปผู้ชนะไม่ได้':'ไม่มีฐานสำหรับเปรียบเทียบ A/B'],
+ ['ประมาณ '+used.toLocaleString('en-US')+' / '+l.toLocaleString('en-US')+' คำขอต่อวัน ('+pct(used,l)+')','แบบจำลองแยกจากตัวกรอง ใช้ '+u+' คน × '+e+' เหตุการณ์ รวมชุดละ '+b+' บวกคำขอเดิม '+x+' · '+(used>=l?'แตะหรือเกินงบแล้ว ลองเพิ่มขนาดชุด':'เหลืองบ '+(l-used)+' คำขอ')+' ยังไม่มีข้อมูลรายชั่วโมงเพื่อทำนายเวลาหมด'],
+ ['ทริปจำลอง · '+m.fish[0]+' เกณฑ์ '+m.fish[1]+' คะแนน',m.quality.join(' · ')+' เป็นชุดทดลองแยกจากเซสชัน ไม่ยืนยันความแม่นจริง'],
+ [m.all+' เซสชัน · '+sales+' · รายรับ '+money(m.gross),m.pending?'ตรวจ '+m.pending+' รายการที่จ่ายแล้วรอสิทธิ์ก่อน เพื่อหลีกเลี่ยงการจ่ายซ้ำ':m.seen?action:'ตรวจช่องทางซื้อของอุปกรณ์ที่เลือก']
+ ][i];
+ if(analysisCache.size>=40)analysisCache.clear();
+ analysisCache.set(key,result);return result;
+}
+function escText(t){return String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')}
+function card(q,i,rows,scope){
+ const [title,detail]=analyze(i,aggregate(rows));
+ return '<article><small>'+escText(scope)+'</small><h2>'+escText(q)+'</h2><b>'+title+'</b><p>'+detail+'</p>'+(i<0?'':'<button onclick="render('+links[i]+')">ดูหน้าที่เกี่ยวข้อง ↗</button>')+'</article>';
+}
+function askAnalyst(question){
+ const q=question.trim().slice(0,180);if(!q)return;
+ const day=q.includes('วันนี้'), rows=group().filter(s=>!day||s.d===0);
+ const i=/เมื่อวาน|สัปดาห์ก่อน|เดือนก่อน/.test(q)?-1:classify(q);
+ conversation.unshift(card(q,i,rows,(el('device').value||'ทุกระบบ')+' · '+(day?'วันล่าสุด':el('period').value+' วัน')+' · ข้อมูลจำลอง'));
+ conversation=conversation.slice(0,8);el('thread').innerHTML=conversation.join('');el('question').value='';
+}
+function analyst(rows,root){
+ const today=rows.filter(s=>s.d===0);
+ root.innerHTML=pair(panel('สรุปอัตโนมัติ · วันล่าสุด',card('สิ่งที่ควรตรวจก่อน',5,today,(el('device').value||'ทุกระบบ')+' · D7 จำลอง')+note('โมเดลจำแนกคำถามในเครื่อง • อ่านอย่างเดียว • ไม่มีการส่งข้อมูลภายนอก')+note('รายงานคำนวณเมื่อเปิดหน้า ไม่มีงานเบื้องหลังขณะปิดแอป')),panel('ถาม AI Analyst','<form id="askForm" class="row"><input id="question" aria-label="คำถาม" placeholder="เช่น ทำไมคนไม่ซื้อ Premium" maxlength="180" required><button class="on">ถาม ↗</button></form><div class="row choices">'+prompts.map((p,i)=>'<button onclick="askAnalyst(prompts['+i+'])">'+p+'</button>').join('')+'</div><div id="thread" aria-live="polite">'+conversation.join('')+'</div><button onclick="conversation=[];analyst(group(),el(\'body\'))">ล้างบทสนทนา</button>'));
+ el('askForm').onsubmit=event=>{event.preventDefault();askAnalyst(el('question').value)};
+}
 
 for(let id of ['device','period'])el(id).onchange=()=>{filter=0;render(view)};render()
 </script></html>

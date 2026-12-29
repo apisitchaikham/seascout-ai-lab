@@ -7,7 +7,18 @@ const fields={period:7,device:'',species:'ทุกชนิด',cut:65,users:10
 const elements=Object.fromEntries(Object.entries(fields).map(([k,value])=>[k,{value}]));
 const document={getElementById:id=>elements[id]??={children:Array(10).fill({offsetTop:0})}};
 vm.runInNewContext(js+`
-assert.equal(names.length,11);
+assert.equal(names.length,12);
+prompts.forEach((q,i)=>assert.equal(classify(q),i));
+assert.equal(classify('ทำไมวันนี้คนไม่เติมเงิน'),0);
+assert.equal(classify('คุยอะไรดี'),-1);
+assert.equal(classify('แก้โค้ดราคา'),-1);
+assert.equal(classify('กดปุ่มสแกนไม่ติด'),1);
+assert.equal(classify('วันนี้ขายได้กี่บาท'),2);
+assert.equal(classify('สรุปวันนี้'),5);
+assert.equal(aggregate(data).pending,5);
+assert.ok(!JSON.stringify(aggregate(data)).includes('"id"'));
+assert.ok(!card('<img onerror=alert(1)>',-1,data,'test').includes('<img'));
+for(let i=0;i<6;i++)assert.doesNotMatch(analyze(i,aggregate(data)).join(' '),/NaN|undefined|Infinity/);
 assert.equal(overview(data).paid,15);
 for(let p of [1,7])for(let d of ['','Android','Web']){
  el('period').value=p;el('device').value=d;
@@ -27,4 +38,4 @@ for(const sp of ['ปลา','หมึก','ทุกชนิด'])for(const t
  assert.doesNotMatch(el('comparison').innerHTML,/NaN|undefined|Infinity/);
 }
 `,{assert,clearInterval,document});
-console.log('OK: 11 views, 6 filter combinations, session endpoints, quota, scenarios and catch metrics');
+console.log('OK: 12 views, 6 filter combinations, session endpoints, quota, scenarios and catch metrics');
